@@ -1,0 +1,29 @@
+/* Compare tab: two distillation columns side by side */
+#vsx h2{font-size:32px}
+.vs-top{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;border-block:1px solid var(--rule)}
+.vs-side{padding:16px 18px 18px;display:grid;gap:10px;align-content:start}
+.vs-side h2{font-size:23px!important;display:flex;align-items:center;gap:8px}.vs-side h2 i,.vs-key i{width:14px;height:14px;border-radius:3px;flex:none;display:inline-block}
+.vs-side label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+.vs-side p{font-size:15px;min-height:44px}
+.vs-warn{font-weight:600}
+.vs-stage{background:var(--stage);color:#fff;display:flex;flex-direction:column}
+.vs-stage svg{width:100%;height:430px;display:block;flex:1 0 430px}
+.vs-stage text{font-family:inherit;fill:#fff;font-size:14px}.vs-stage text.h{font-weight:600;font-size:17px}.vs-stage text.s{fill:#d3e4e5}
+.vs-stage p{padding:0 18px 14px;font-size:14px;color:#bdd5d6;text-align:center}
+.vs-try{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px max(20px,2.4vw)}
+.vs-try .btn{padding:0 14px}
+.vs-ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px;margin:18px 0 20px;font-size:15px}
+.vs-ctl label,.vs-ctl>div{display:grid;gap:4px;align-content:start}.vs-ctl input{width:100%;height:44px;margin:0;accent-color:var(--cap)}.vs-ctl output{font-weight:600}
+.vs-say{font-size:17px;max-width:72ch;margin-top:10px}
+.vs-key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}.vs-key span{display:inline-flex;gap:8px;align-items:center}
+.vs-g{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 20px;border-top:1px solid var(--rule);padding:12px 0}.vs-g:first-child{margin-top:12px}
+.vs-g h3{padding-top:8px}
+.vs-r{display:grid;grid-template-columns:200px minmax(0,1fr) 128px;gap:4px 16px;align-items:center;padding:7px 0}
+.vs-r+.vs-r{border-top:1px solid var(--hair)}
+.vs-r .n{font-size:15px}.vs-r .d{font-size:15px;font-weight:600;text-align:right}
+.vs-b{display:grid;gap:2px}.vs-b div{display:flex;align-items:center;gap:8px;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vs-b i{height:15px;flex:none;border-radius:0 4px 4px 0}
+#money .btn+.btn{width:100%;margin-top:8px}
+#vsx th:nth-child(1),#vsx td:nth-child(1){text-align:left}
+@media(max-width:1080px){.vs-top{grid-template-columns:repeat(2,minmax(0,1fr))}.vs-stage{grid-row:2;grid-column:1/-1}.vs-r{grid-template-columns:160px minmax(0,1fr) 116px}}
+@media(max-width:680px){#vsx h2{font-size:27px}.vs-side{padding:14px 12px}.vs-side p{font-size:14px}.vs-stage svg{height:360px;flex-basis:360px}.vs-stage text.h{font-size:15px}.vs-ctl{grid-template-columns:minmax(0,1fr)}.vs-g{grid-template-columns:minmax(0,1fr)}.vs-r{grid-template-columns:minmax(0,1fr) auto}.vs-b{grid-column:1/-1;grid-row:2}}

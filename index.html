@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Separation process explorer</title>
+<meta name="description" content="Interactive explorer of distillation, absorption, stripping, extraction and flash, built on Aspen Plus results. See how each design choice changes purity, energy use and cost, in 2D and 3D.">
+<meta property="og:title" content="Separation process explorer"><meta property="og:type" content="website">
+<meta property="og:description" content="Explore distillation, absorption, extraction and flash designs built on Aspen Plus results, in 2D and 3D.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e3a40'/%3E%3Crect x='11' y='4' width='10' height='24' rx='4' fill='%23ffd23f'/%3E%3Cpath d='M11 16h10v8a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4z' fill='%23ef6a35'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1c1f);--panel:light-dark(#fff,#10272b);--ink:light-dark(#10282c,#eaf3f3);--soft:light-dark(#4c6266,#a3b9bc);--rule:light-dark(#d5dedf,#28444a);--hair:light-dark(#e6ecec,#1d373c);--pick:light-dark(#0e3a40,#ffd23f);--onpick:light-dark(#fff,#10282c);--stage:#0e3a40;--cap:light-dark(#0086a3,#0a9fbd);--util:light-dark(#ef6a35,#e8683a);--hot:light-dark(#b3123f,#ff6f91);--wash:light-dark(#eef4f4,#16333a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:32px}h3{font-size:23px}p{margin:0}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--util);outline-offset:2px}
+.sub{color:var(--soft);font-size:15px}
+header{padding:16px max(20px,2.4vw) 14px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between}
+/* workbench */
+#bench{display:grid;grid-template-columns:236px minmax(0,1fr) 348px;border-block:1px solid var(--rule)}
+#menu{padding:14px 0;border-right:1px solid var(--rule)}
+#menu h2,#side h2{font-size:20px;padding:0 18px 8px}
+#mix button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 18px;border-top:1px solid var(--hair)}
+#mix button:not([aria-pressed=true]):hover{background:var(--wash)}
+#mix b{display:block;font-weight:600;font-size:17px;line-height:1.2}#mix span{font-size:14px;color:var(--soft);line-height:1.25;display:block;margin-top:2px}
+#mix [aria-pressed=true]{background:var(--pick);color:var(--onpick)}#mix [aria-pressed=true] span{color:inherit;opacity:.85}
+#stage{background:var(--stage);color:#fff;position:relative;display:flex;flex-direction:column}
+#stage :focus-visible{outline-color:#ffd23f}
+#cap{padding:14px 18px 0;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+#cap p{font-size:14px;color:#bdd5d6}
+#flag{flex:none;font-weight:600;font-size:14px;padding:4px 10px;border-radius:4px;background:#fff;color:#10282c}
+#flag.bad{background:#ffd23f}
+#cv{position:relative;flex:1 0 560px}
+#cv canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.lab{position:absolute;font-size:14px;line-height:1.25;pointer-events:none}.lab b{font-weight:600;font-size:16px;display:block}
+.lab span{display:block;color:#d3e4e5}
+#dims{left:0;right:0;text-align:center}
+#none{position:absolute;inset:32% 12% auto;text-align:center;background:#fff;color:#10282c;padding:16px 18px;border-radius:6px}
+#insp{padding:0 18px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center;font-size:14px}
+#insp output{grid-column:1/-1;min-height:40px;color:#fff}
+#insp input{accent-color:#ffd23f;width:100%;height:32px}
+#key{padding:0 18px 12px;display:flex;align-items:center;gap:8px;font-size:14px;flex-wrap:wrap}
+#key i{height:10px;flex:1 1 90px;border-radius:5px;background:linear-gradient(90deg,#b3123f,#f2762e,#ffd23f)}
+#side{border-left:1px solid var(--rule);padding:14px 0 0;display:flex;flex-direction:column}
+.fld{padding:0 18px 12px;display:grid;gap:4px;font-size:14px;color:var(--soft)}
+select{min-height:44px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);padding:0 10px;font-size:16px;width:100%}
+.seg{display:flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button{flex:1;border:0;background:none;min-height:44px;padding:0 2px;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}.seg button+button{border-left:1px solid var(--rule)}
+.seg button:hover{background:var(--wash)}.seg [aria-pressed=true],.seg [aria-pressed=true]:hover{background:var(--pick);color:var(--onpick);font-weight:600}
+#deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--wash);border-block:1px solid var(--rule)}
+#deck::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:4px 12px;align-content:start;min-height:212px}
+.sl h3,.sl p{grid-column:1}.sl h3{font-size:30px}.sl p{font-size:15px}.sl .d{color:var(--soft);margin-top:6px}.sl svg{grid-column:2;grid-row:1/4;width:84px;height:176px}
+#nav{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:8px;padding:10px 18px}
+#nav button,.btn{min-height:44px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:6px;font-weight:600}
+#nav button:hover,.btn:hover{background:var(--wash)}#nav button:disabled{opacity:.35;cursor:default}
+#nav svg{width:20px;height:20px;display:block;margin:auto}
+#pos{font-variant-numeric:tabular-nums}
+#money{padding:4px 18px 16px;margin-top:auto}
+#money dl{margin:0;display:grid}#money div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--hair);align-items:baseline}
+#money dt{font-size:15px}#money dd{margin:0;font-weight:600;font-size:18px;text-align:right;white-space:nowrap}#money dd small{display:block;font-weight:500;font-size:13px;color:var(--soft)}
+#pin{width:100%;margin-top:8px}
+/* lower bands */
+#bars small{display:none}
+.band{padding:clamp(28px,3.4vw,48px) max(20px,2.4vw)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,64px)}
+.band+.band{border-top:1px solid var(--rule)}
+#ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px;margin:18px 0 16px;font-size:15px}
+#ctl label{display:grid;gap:4px;align-content:start}#ctl output{font-weight:600}
+#ctl input{width:100%;height:44px;margin:0;accent-color:var(--cap)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--soft);min-height:22px}.leg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}.leg i.ln{height:3px;width:18px;vertical-align:4px}
+#bars{display:grid;margin-top:6px}
+#bars button{display:grid;grid-template-columns:minmax(118px,190px) minmax(0,1fr);gap:12px;align-items:center;min-height:36px;border:0;border-top:1px solid var(--hair);background:none;text-align:left;padding:4px 8px;font-size:15px}
+#bars button:hover{background:var(--wash)}#bars [aria-pressed=true]{background:var(--wash);box-shadow:inset 0 0 0 2px var(--pick);border-radius:4px}
+#bars .t{display:flex;align-items:center;gap:2px;font-variant-numeric:tabular-nums}
+#bars .t i{height:18px;flex:none}#bars .t i.e{border-radius:0 4px 4px 0}#bars .t span{padding-left:8px;white-space:nowrap}#bars .t em{font-style:normal;color:var(--soft);font-size:14px}
+.ch svg{width:100%;height:450px;display:block;margin-top:8px;touch-action:pan-y}
+.ch text{fill:var(--soft);font-size:13px;font-family:inherit}.ch text.b{fill:var(--ink);font-weight:600}
+.seg.sm{max-width:360px;margin-top:12px}
+.src{font-size:14px;color:var(--soft);margin-top:10px;max-width:78ch}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#10282c;color:#fff;border:1px solid #5c7f84;border-radius:5px;padding:7px 10px;font-size:14px;line-height:1.35;max-width:250px;white-space:pre-line}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 12px 7px 0;text-align:right;border-top:1px solid var(--hair);white-space:nowrap}th{font-weight:600;color:var(--soft);white-space:normal;vertical-align:bottom;min-width:84px}th:first-child,td:first-child{text-align:left}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px}summary::before{content:"+";font-size:22px;width:16px}details[open]>summary::before{content:"\2212"}
+#notes ul{margin:14px 0 0;padding:0;list-style:none;columns:2;column-gap:clamp(28px,4vw,64px);font-size:15px}#notes li{break-inside:avoid;margin-bottom:12px}
+#vs{margin:12px 18px 0;align-self:flex-start;width:min(320px,calc(100% - 36px));border-color:#4d777c}#vs button,#cams button{color:#fff}#vs button+button{border-color:#4d777c}
+#vs button:hover,#cams button:hover{background:#1b4f56}#vs [aria-pressed=true],#vs [aria-pressed=true]:hover,#cams [aria-pressed=true],#cams [aria-pressed=true]:hover{background:#ffd23f;color:#10282c}
+#c3{position:absolute;inset:0;overflow:hidden}#c3 canvas{display:block;width:100%;height:100%;cursor:grab}#c3 canvas:active{cursor:grabbing}
+.lab3{position:absolute;transform:translate(-50%,-50%);background:#fff;color:#10282c;font-weight:600;font-size:14px;line-height:1.2;padding:3px 8px;border-radius:4px;white-space:nowrap;pointer-events:none;visibility:hidden}
+#msg3{position:absolute;left:12%;right:12%;top:38%;text-align:center}
+#p3{padding:12px 18px 16px}#cams{display:flex;flex-wrap:wrap;gap:6px}#cams button{flex:1 1 auto;min-height:44px;padding:0 12px;border:1px solid #4d777c;border-radius:6px;background:none;font-size:15px}
+#zm{position:absolute;right:12px;top:12px;display:grid;gap:6px}#zm button{width:44px;height:44px;border:1px solid #4d777c;border-radius:6px;background:#0e3a40;color:#fff;font-size:22px;line-height:1}#zm button:hover{background:#1b4f56}
+#d3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px;margin:14px 0 0}#d3 dt{font-size:14px;color:#bdd5d6}#d3 dd{margin:0;font-weight:600;font-size:18px;line-height:1.25}
+#n3{font-size:14px;color:#d3e4e5;margin-top:12px;max-width:80ch}
+.v3 #col,.v3 .lab,.v3 #none,.v3 #insp,.v3 #key{display:none!important}
+[hidden]{display:none!important}
+@media(max-width:1080px){#bench{grid-template-columns:minmax(0,1fr) 316px}#menu{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--rule);padding:12px 0}
+#mix{display:flex;overflow-x:auto;gap:8px;padding:2px 18px}#mix button{flex:none;width:auto;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;min-height:44px}#mix span{display:none}}
+@media(max-width:680px){h1{font-size:30px}h2{font-size:27px}header .sub{font-size:14px}#bench{grid-template-columns:minmax(0,1fr)}#side{border-left:0}#cv{flex-basis:470px}.two,#ctl{grid-template-columns:minmax(0,1fr)}#notes ul{columns:1}
+.lab{font-size:13px}#d3{grid-template-columns:repeat(2,minmax(0,1fr))}.lab b{font-size:14px}#bars button{grid-template-columns:104px minmax(0,1fr);gap:8px;padding:4px}#bars{--lab:66px}#bars .t em{display:none}#bars small{display:block;font-size:13px;color:var(--soft);line-height:1.2}#bars button{font-size:14px}.ch svg{height:330px}.sl{min-height:190px}}
+#notes a{color:inherit}
+</style><link rel="stylesheet" href="more.css"><link rel="stylesheet" href="compare.css"></head><body>
+<header><h1>Separation process explorer</h1><p class="sub">Aspen Plus V15 results for a 100 kmol/h feed</p></header>
+<nav id="tabs" aria-label="Technique"><a href="#benzene-toluene">Distillation</a><a href="#absorber">Absorption and stripping</a><a href="#extraction-column">Extraction</a><a href="#flash">Flash</a><a href="#compare">Compare</a></nav>
+<main id="dist">
+<section id="bench">
+ <nav id="menu" aria-label="Mixtures"><h2>Mixture</h2><div id="mix"></div></nav>
+ <div id="stage">
+  <div id="cap"><div><h2 id="mname"></h2><p id="mdesc"></p></div><span id="flag" role="status"></span></div>
+  <div class="seg" id="vs" role="group" aria-label="View"><button data-v="0" aria-pressed="true">2D column</button><button data-v="1" aria-pressed="false">3D plant</button></div>
+  <div id="cv"><canvas id="col" role="img"></canvas><div class="lab" id="lf"></div><div class="lab" id="ld"></div><div class="lab" id="lb"></div><div class="lab" id="dims"></div><div id="none" hidden></div><div id="c3" hidden><div id="msg3"></div><div id="zm"><button data-z="1.25" aria-label="Zoom in">+</button><button data-z="0.8" aria-label="Zoom out">&minus;</button></div></div></div>
+  <div id="p3" hidden><div id="cams" role="group" aria-label="Camera"><button data-c="plant">Whole plant</button><button data-c="column">Column</button><button data-c="feed">Feed line</button><button data-c="pump">Feed pump</button><button data-c="stage">Feed stage</button><button data-c="cond">Condenser</button><button data-c="reb">Reboiler</button></div><dl id="d3"></dl><p id="n3"></p></div>
+  <div id="insp"><label for="st">Inspect stage</label><input type="range" id="st" min="1" value="1"><output id="sto" for="st"></output></div>
+  <div id="key"><span id="kh"></span><i></i><span id="kl"></span></div>
+ </div>
+ <div id="side"><h2>Conditions</h2>
+  <label class="fld" for="mode">What changes from slide to slide<select id="mode"><option value="0">Reflux, new column each time</option><option value="1">Reflux, existing column</option><option value="2">Feed heat, purity held</option><option value="3">Feed heat, reflux held</option></select></label>
+  <div class="fld"><span id="pl">Column pressure, bar</span><div class="seg" id="ps" role="group" aria-labelledby="pl"></div></div>
+  <div id="deck" tabindex="0" role="group" aria-label="Condition slides. Use left and right arrow keys."></div>
+  <div id="nav"><button id="prev" aria-label="Previous condition"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 3 6 10l7 7"/></svg></button><button id="play"><span id="pt">Play</span> <span id="pos"></span></button><button id="next" aria-label="Next condition"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m7 3 7 7-7 7"/></svg></button></div>
+  <div id="money"><dl id="dl"></dl><button class="btn" id="pin">Pin this condition to compare</button><button class="btn" id="cmp">Compare it side by side</button></div>
+ </div>
+</section>
+<section class="band"><h2 id="find">Loading the Aspen results</h2>
+ <div id="ctl"><label for="met">Compare slides by<select id="met"></select></label>
+ <label for="yr"><span>Years of operation: <output id="yro"></output></span><input type="range" id="yr" min="1" max="20"></label>
+ <label for="sp"><span>Steam price: <output id="spo"></output></span><input type="range" id="sp" min="50" max="300" step="10"></label></div>
+ <div class="leg" id="bleg"></div><div id="bars"></div><p class="src" id="bsrc"></p>
+ <details><summary>Show these conditions as a table</summary><div class="scroll"><table id="tab"></table></div></details>
+</section>
+<section class="band two">
+ <div class="ch"><h2>McCabe-Thiele diagram</h2><div class="leg" style="margin-top:12px"><span><i class="ln" style="background:var(--cap)"></i>Equilibrium</span><span><i class="ln" style="background:var(--util)"></i>Stages</span><span><i class="ln" style="background:var(--soft)"></i>y = x</span></div><svg id="mt" role="img"></svg><p class="src" id="msrc"></p></div>
+ <div class="ch"><h2>Inside the column</h2><div class="seg sm" id="pk" role="group" aria-label="Profile shown"></div><svg id="pf" role="img"></svg><p class="src" id="psrc"></p></div>
+</section>
+<section class="band" id="notes"><h2>Where the numbers come from</h2><ul>
+<li><b>Aspen Plus V15.</b> Purity, temperatures, duties, reflux, boilup and equilibrium curves come from RadFrac columns and flashes. Five mixtures use NRTL. Propylene / propane uses Peng-Robinson.</li>
+<li><b>Stage profiles.</b> Aspen printed every stage for 29 columns and about eight stages for the rest. The stages between are calculated from Aspen's equilibrium data. Tested on the 29 full profiles, this stays within 0.02 mole fraction and 0.4 °C.</li>
+<li><b>Sizes.</b> Diameter comes from the Fair flooding correlation at 80% of flooding, and tray count from O'Connell efficiency, using the Aspen flows. Tray spacing is 0.61 m.</li>
+<li><b>Feed pump and pipe.</b> Estimated for this page, not Aspen results. Liquid pipe is the smallest standard size (schedule 40) that stays under 1.5 m/s, and lines after a heater stay under 20 m/s or the API erosion limit, whichever is lower. The pump head covers the climb to the feed stage, pipe friction and 0.7 bar across the control valve (plus 0.3 bar for a heater), at 50% pump efficiency. The feed drum is assumed to sit at column pressure with its liquid 5 m up. Liquid properties come from the open-source thermo library. The pumps are not in the cost totals.</li>
+<li><b>Costs.</b> Equipment costs are Luyben-type correlations in 2006 dollars, multiplied by 1.78 to bring them to October 2026. The multiplier is an estimate from the CEPCI plant cost index, which averaged <a href="https://issuu.com/androsov.info/docs/che_2013_04/84" target="_blank" rel="noopener">499.6 in 2006</a> and is about 890 now, built from its <a href="https://www.chemengonline.com/2026-cepci-updates-october-prelim-and-september-final/" target="_blank" rel="noopener">published yearly changes</a> because the exact 2026 values are not public. Plants run 8,000 h per year. Use the costs to compare designs, not as quotes. Utility prices were looked up in December 2026 and cover running the utility plant, not building it. Steam is $8.47 per GJ at 160 °C, $8.91 at 184 °C and $10.59 at 254 °C, worked out with the <a href="https://www1.eere.energy.gov/manufacturing/tech_assistance/pdfs/tech_brief_true_cost.pdf" target="_blank" rel="noopener">DOE method</a> from US industrial natural gas at $5.33 per 1,000 cubic feet, the average for August 2025 to July 2026 (<a href="https://www.eia.gov/dnav/ng/hist/n3035us3m.htm" target="_blank" rel="noopener">EIA</a>). Cooling water is $1.31, chilled water $5.83 and refrigerant at -20 °C $11.17 per GJ. Those are estimates from electricity at 9.16 cents per kWh (<a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a" target="_blank" rel="noopener">EIA</a>), tower water at $1.00 per tonne (<a href="https://www.osti.gov/servlets/purl/1975260" target="_blank" rel="noopener">PNNL</a>), <a href="https://www.energy.gov/eere/femp/purchasing-energy-efficient-water-cooled-electric-chillers" target="_blank" rel="noopener">federal chiller efficiency</a> and a typical <a href="https://baltimoreaircoil.com/es/download_api_endpoint/528/ashrae_journal_feb2014_savingnrgwithct.pdf" target="_blank" rel="noopener">cooling plant power split</a>. Totals over several years are not discounted.</li>
+<li><b>Feed heating is not costed.</b> A hotter feed cuts the reboiler bill, but the heat put into the feed upstream is not in these totals.</li>
+<li><b>Pressure.</b> The NRTL parameters are extrapolated at the higher pressures, so treat those results with more caution, most of all near an azeotrope.</li>
+<li><b>Raised reflux.</b> 40 conditions for the two water mixtures cannot run at the study's common reflux, because the feed brings in too much vapor. Aspen ran them close to the lowest reflux that works, with boilup set to 5% of the bottoms flow. They are marked.</li>
+<li><b>Drawing.</b> The column gets taller and wider with the design, but it is not to scale. The 3D plant is a schematic layout. Stages are Aspen's ideal stages. The real tray count is written under the column.</li></ul></section>
+</main><main id="more" hidden></main><main id="vsx" hidden></main><div id="tip" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const MIX=[
+ {k:'BT',id:'benzene-toluene',a:'benzene',b:'toluene',z:.5,xD:.99,xB:.01,base:1.01325,m:'NRTL',d:'Near-ideal benchmark'},
+ {k:'MW',id:'methanol-water',a:'methanol',b:'water',z:.4,xD:.99,xB:.01,base:1.01325,m:'NRTL',d:'Wide-boiling, no azeotrope'},
+ {k:'EW',id:'ethanol-water',a:'ethanol',b:'water',z:.1,xD:.84,xB:.005,base:1.01325,m:'NRTL',d:'Azeotrope caps the distillate purity'},
+ {k:'AC',id:'acetone-chloroform',a:'acetone',b:'chloroform',z:.6,xD:.98,xB:.4,base:1.01325,m:'NRTL',d:'Azeotrope caps the bottoms purity'},
+ {k:'EBS',id:'ethylbenzene-styrene',a:'ethylbenzene',b:'styrene',z:.58,xD:.98,xB:.01,base:.1,m:'NRTL',d:'Heat-sensitive, under vacuum'},
+ {k:'PP',id:'propylene-propane',a:'propylene',b:'propane',z:.6,xD:.995,xB:.05,base:20,m:'Peng-Robinson',d:'Close-boiling, very tall column'}];
+const cap1=s=>s[0].toUpperCase()+s.slice(1);
+const FEED={'Tbub-40':['Cold liquid feed','40 °C below boiling'],'Tbub-20':['Cool liquid feed','20 °C below boiling'],'q=1.0':['Boiling liquid feed','No vapor yet'],'q=0.75':['25% vapor feed','Partly boiled'],'q=0.5':['50% vapor feed','Half boiled'],'q=0.25':['75% vapor feed','Mostly vapor'],'q=0.0':['Saturated vapor feed','All vapor, none superheated'],'Tdew+20':['Hot vapor feed','20 °C superheated'],'Tdew+40':['Very hot vapor feed','40 °C superheated']};
+const MET={total:'Total cost over the years chosen',util:'Utilities per year',cap:'Capital cost',Qr:'Reboiler duty',Qc:'Condenser duty',imp:'Impurity in the distillate',fl:'Flooding',H:'Column height',D:'Column diameter',N:'Aspen stages'};
+const PK=['Temperature','Composition','Flows'];
+let S={mix:0,mode:0,P:null,i:null,yr:10,sp:100,met:'total',pk:0,pin:null,v:0};
+let data={},vle=[],rows=[],cur=null,hs=null,playing=0,ready=false;
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+const nf=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const usd=v=>v>=1e6?'$'+nf(v/1e6,2)+'M':'$'+nf(v/1e3,0)+'K';
+const pct=v=>{const p=v*100;return nf(p,p>99.5&&p<100?2:1)+'%'};
+const pb=p=>String(+p.toPrecision(3));
+const util=r=>r.st*S.sp/100+r.cw,total=r=>(S.mode==1?0:r.cap)+S.yr*util(r);
+const M=()=>MIX[S.mix];
+const okSpec=r=>r.xD>=M().xD-1e-4,flood=r=>r.fl>100.05;
+const val=(r,k)=>k=='total'?total(r):k=='util'?util(r):k=='imp'?(1-r.xD)*100:r[k];
+const fmt=(v,k)=>({total:usd,util:usd,cap:usd,Qr:v=>nf(v)+' kW',Qc:v=>nf(v)+' kW',imp:v=>nf(v,2)+'%',fl:v=>nf(v)+'%',H:v=>nf(v,1)+' m',D:v=>nf(v,2)+' m',N:v=>nf(v)})[k](v);
+const refl=v=>nf(v,v<10?2:1);
+const name=r=>S.mode<2?'Reflux '+refl(r.R):FEED[r.f][0];
+const ramp=(()=>{const c=[[179,18,63],[242,118,46],[255,210,63]];return x=>{x=Math.max(0,Math.min(1,x))*2;const i=x<1?0:1,t=x-i;return c[i].map((v,j)=>Math.round(v+(c[i+1][j]-v)*t))}})();
+const rgb=(x,a=1)=>`rgba(${ramp(x)},${a})`;
+
+/* ---------- state ---------- */
+function save(){try{localStorage.setItem('bdx',JSON.stringify(S))}catch(e){}}
+async function get(k){if(!data[k]){const r=await fetch('data/'+k+'.json');if(!r.ok)throw Error('Could not load '+k);data[k]=await r.json()}return data[k]}
+async function pick(i,keep){
+ stop();const want=i;ready=false;S.mix=i;menu();$('mname').textContent=cap1(M().a)+' / '+M().b;$('mdesc').textContent='Loading the Aspen results';
+ try{await get(M().k)}catch(e){$('find').textContent='The results for this mixture did not load. Reload the page to try again.';return}
+ if(S.mix!==want)return;
+ if(!keep){S.P=M().base;S.i=null;S.pin=null}
+ ready=true;study()}
+function presses(){return [...new Set(data[M().k].filter(r=>r.s==S.mode).map(r=>r.P))].sort((a,b)=>a-b)}
+function study(){
+ const ps=presses();if(!ps.includes(S.P))S.P=ps.includes(M().base)?M().base:ps[0];
+ rows=data[M().k].filter(r=>r.s==S.mode&&r.P==S.P);if(S.mode<2)rows.sort((a,b)=>a.R-b.R);
+ if(S.i==null||!rows[S.i]){let b=0;rows.forEach((r,j)=>{const t=S.mode<2?Math.abs(r.m-1.2):r.f=='q=1.0'?0:1,o=S.mode<2?Math.abs(rows[b].m-1.2):rows[b].f=='q=1.0'?0:1;if(t<o)b=j});S.i=b}
+ $('mode').value=S.mode;
+ $('pl').textContent=S.mode==1?'Column pressure, bar (this study has one)':'Column pressure, bar';
+ $('ps').innerHTML=ps.map(p=>`<button data-p="${p}" aria-pressed="${p==S.P}">${pb(p)}</button>`).join('');
+ $('mdesc').textContent=`${M().d}. ${M().m}. Target: ${pct(M().xD)} ${M().a} overhead.`;
+ $('kh').textContent='All '+M().b;$('kl').textContent='All '+M().a;
+ deck();go(S.i,true)}
+function menu(){$('mix').innerHTML=MIX.map((m,i)=>`<button data-i="${i}" aria-pressed="${i==S.mix}"><b>${cap1(m.a)} / ${m.b}</b><span>${m.d}</span></button>`).join('')}
+function change(r,q){ /* what changed since the slide before */
+ if(!q)return 'First slide. Step forward to see what changes.';if(q.bad||r.bad)return '';
+ const p=(a,b)=>{const d=(a/b-1)*100;return Math.abs(d)<.5?'about the same':(d>0?'up ':'down ')+nf(Math.abs(d))+'%'},o=[];
+ if(S.mode==0&&r.N!=q.N)o.push(`${Math.abs(r.N-q.N)} ${r.N<q.N?'fewer':'more'} stage${Math.abs(r.N-q.N)>1?'s':''}`);
+ if(S.mode==1||S.mode==3)o.push(`distillate ${pct(q.xD)} to ${pct(r.xD)}`);
+ if(S.mode==2||S.mode==3&&(r.low||q.low))o.push(`reflux ${refl(q.R)} to ${refl(r.R)}`);
+ o.push('utilities '+p(util(r),util(q)));if(S.mode!=1)o.push('capital '+p(r.cap,q.cap));
+ return 'Since the last slide: '+o.join(', ')+'.'}
+function deck(){
+ const ok=rows.filter(r=>!r.bad),hm=Math.max(...ok.map(r=>r.H)),dm=Math.max(...ok.map(r=>r.D));
+ $('deck').innerHTML=rows.map((r,i)=>{
+  const t=S.mode<2?[`${nf(r.m,2)} times the minimum`,`${r.N} stages, feed on stage ${r.nf}`]:[FEED[r.f][1]+(r.ft!=null?`, ${nf(r.ft)} °C`:''),r.bad?'No Aspen result':S.mode==2?`Reflux set to ${refl(r.R)} to hold purity`:r.low?`Reflux raised to ${refl(r.R)}, close to the lowest that runs with this feed`:`Reflux held at ${refl(r.R)}`];
+  let g='';if(!r.bad){const h=70+80*r.H/hm,w=16+26*r.D/dm,x=42-w/2,y=170-h;g=`<svg viewBox="0 0 84 176" aria-hidden="true"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1">${[0,.1,.25,.4,.5,.6,.75,.9,1].map(f=>`<stop offset="${f}" stop-color="${rgb(r.x[Math.round(f*(r.N-1))])}"/>`).join('')}</linearGradient></defs><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w/2.6}" fill="url(#g${i})"/><path d="M4 ${y+h*(r.nf-1)/(r.N-1)}H${x-3}" stroke="var(--ink)" stroke-width="2"/><path d="M8 171H76" stroke="var(--soft)"/></svg>`}
+  return `<div class="sl"><h3>${name(r)}</h3><p>${t[0]}<br>${t[1]}</p><p class="d">${r.bad?'Nothing is estimated in its place.':change(r,rows[i-1])}</p>${g}</div>`}).join('')}
+let lock=0;
+function go(i,jump){
+ S.i=Math.max(0,Math.min(rows.length-1,i));const old=cur;cur=rows[S.i];hs=null;
+ const d=$('deck'),x=S.i*d.clientWidth;if(Math.abs(d.scrollLeft-x)>2){lock=performance.now()+(jump?120:700);d.scrollTo({left:x,behavior:jump||still.matches?'instant':'smooth'})}
+ $('prev').disabled=S.i==0;$('next').disabled=S.i==rows.length-1;$('pos').textContent=`${S.i+1} of ${rows.length}`;
+ if(!cur.bad){const n=$('st');n.max=cur.N;n.value=cur.nf;n.disabled=false}else $('st').disabled=true;
+ tween(old&&!old.bad?old:null);show();save()}
+function show(){flag();money();compare();charts();inspect();if(S.v)three()}
+function flag(){const f=$('flag'),r=cur;let t='Meets purity',b=0;
+ if(r.bad){t='No result';b=1}else if(flood(r)){t='Floods';b=1}else if(!okSpec(r)){t='Misses purity';b=1}
+ f.textContent=t;f.className=b?'bad':''}
+function money(){
+ const r=cur,p=S.pin;$('pin').disabled=!!r.bad;
+ if(r.bad){$('dl').innerHTML='<div><dt>No sizes or costs without an Aspen result</dt></div>';return}
+ const L=[[S.mode==1?'Capital, already spent':'Capital',usd,r=>r.cap],['Utilities per year',usd,util],[`${S.mode==1?'Utilities':'Total'} over ${S.yr} year${S.yr>1?'s':''}`,usd,r=>S.mode==1?S.yr*util(r):total(r)],['Reboiler and condenser',v=>nf(v)+' kW',r=>r.Qr+r.Qc],[cap1(M().a)+' recovered',pct,r=>r.rec]];
+ $('dl').innerHTML=L.map(([n,f,g],i)=>`<div><dt>${n}</dt><dd>${f(g(r))}${p?`<small>pinned ${f(g(p.r))}</small>`:''}</dd></div>`).join('');
+ $('pin').textContent=p?'Clear pinned: '+p.n:'Pin this condition to compare'}
+
+/* ---------- 3D feed line ---------- */
+let F3=null,lib=null,fd=null;
+const NPS=[['½',15.8],['¾',20.9],['1',26.6],['1½',40.9],['2',52.5],['3',77.9],['4',102.3],['6',154.1],['8',202.7],['10',254.5],['12',303.2],['16',381],['20',477.8],['24',574.6]];
+const MOT=[.18,.25,.37,.55,.75,1.1,1.5,2.2,3,4,5.5,7.5,11,15,18.5,22,30];
+const size=(q,v)=>{const need=Math.sqrt(q/3600/v*4/Math.PI)*1000,p=NPS.find(n=>n[1]>=need);return p?{n:p[0]+' in',d:p[1]}:{n:nf(Math.ceil(need/50)*50)+' mm duct',d:Math.ceil(need/50)*50}};
+function line(r){const p=fd.find(f=>f.k==M().k&&f.P==r.P&&f.f==r.f),g=9.81,kg=100*p.mw,q=kg/p.rl,a=size(q,1.5),D=a.d/1000,v=q/3600/(Math.PI/4*D*D);
+ const vf=r.f[0]=='q'?+(1-+r.f.slice(2)).toFixed(2):r.f.startsWith('Tdew')?1:0,z=4+r.H*(1-(r.nf-1.5)/(r.N-2)),Re=p.rl*v*D/p.mu,f=.25/Math.log10(4.5e-5/(3.7*D)+5.74/Re**.9)**2;
+ const hf=(f*(20+z)/D+10)*v*v/2/g,dp=vf?1e5:.7e5,h=z-5+hf+dp/(p.rl*g),kw=p.rl*g*h*q/3600/.5/1000,m=MOT.find(x=>x>=kw*1.2)||kw*1.2,qm=kg*(vf/p.rv+(1-vf)/p.rl),b0=vf?size(qm,Math.min(20,122/Math.sqrt(kg/qm))):null,b=b0&&b0.d<a.d?a:b0;
+ return {q,a,v,vf,z,h,kw,m,b,T:p.T,hf}}
+function load(u){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>{s.remove();no(Error(u))};document.head.append(s)})}
+async function need3(){if(!lib)lib=(async()=>{if(!self.THREE)await load('lib/three.min.js');await Promise.all([self.THREE.OrbitControls||load('lib/OrbitControls.js'),load('plant3d.js')]);fd=await(await fetch('data/feed.json')).json();F3=Plant3D($('c3'),still.matches,(i,e)=>{if(i!==hs)F3.mark(i);hover(i,e)});F3.canvas.setAttribute('role','img')})();return lib}
+const css=x=>`rgb(${ramp(x)})`;
+async function three(){
+ const say=t=>{$('msg3').textContent=t;$('msg3').hidden=!t};
+ if(!F3){say('Loading the 3D model');try{await need3()}catch(e){lib=null;say('The 3D model could not start in this browser. The 2D column still works.');$('d3').innerHTML='';$('n3').textContent='';return}if(!S.v)return;F3.resize()}
+ const r=cur;F3.canvas.hidden=!!r.bad;$('c3').classList.toggle('x',!!r.bad);document.querySelectorAll('.lab3').forEach(e=>e.hidden=!!r.bad);
+ if(r.bad){F3.run(false);say('No Aspen result at this condition, so there is no feed line to size.');$('d3').innerHTML='';$('n3').textContent='';return}
+ say('');const l=line(r),rad=d=>Math.min(.24,.065+.0009*d),lm=lim(),n=Math.min(16,r.N-2),st=[],mq=Math.max(...data[M().k].filter(o=>!o.bad).map(o=>o.Qr)),mc=Math.max(...data[M().k].filter(o=>!o.bad).map(o=>o.Qc));
+ /* up to 16 trays are drawn; the feed stage is always one of them */
+ const fi=Math.round((r.nf-2)/(r.N-3)*(n-1));for(let i=0;i<n;i++){const q=i<=fi?(fi?2+(r.nf-2)*i/fi:r.nf):r.nf+(r.N-1-r.nf)*(i-fi)/(n-1-fi),k=Math.round(q);st.push({n:k,c:css(r.x[k-1]),feed:i==fi})}
+ F3.set({R:.8+.4*r.D/lm[1],hf:.74+.26*r.H/lm[0],stages:st,r:rad(l.a.d),r2:l.b?Math.max(rad(l.b.d),rad(l.a.d)):0,vap:l.vf,v:.5+l.v*.6,feed:css(M().z),top:css(r.xD),topV:css(r.y[1]),bot:css(r.xB),botV:css(r.y[r.N-1]),qc:r.Qc/mc,qr:r.Qr/mq,rr:Math.min(1,r.R/10),name:'Feed stage '+r.nf});
+ F3.canvas.setAttribute('aria-label',`3D distillation plant for ${M().a} and ${M().b}: feed pump, column with ${r.N} stages, condenser and reboiler`);
+ facts(); cams();F3.run(seen)}
+function facts(){
+ const r=cur,l=line(r),m=F3.mode||'plant',D=100*(M().z-M().xB)/(M().xD-M().xB),cw=/^Cooling/.test(r.cu),hs_=/^LP/.test(r.hu)?2083:/^MP/.test(r.hu)?2000:1698,u=s=>s.replace(/ \(.*/,'');let F,t='';
+ const kw=v=>nf(v)+' kW',km=v=>nf(v,1)+' kmol/h';
+ if(m=='plant')F=[['Distillate',km(D)+' at '+pct(r.xD)],['Bottoms',km(100-D)+' at '+pct(1-r.xB)],['Condenser',kw(r.Qc)],['Reboiler',kw(r.Qr)],['Column',nf(r.H,1)+' m by '+nf(r.D,2)+' m'],['Stages',r.N],['Reflux ratio',refl(r.R)],['Utilities per year',usd(util(r))]],t='Flows, purity and duties are Aspen Plus results. Column size and costs are correlations applied to them.';
+ else if(m=='column')F=[['Aspen stages',r.N],['Real trays',r.tr],['Height',nf(r.H,1)+' m'],['Diameter',nf(r.D,2)+' m'],['Flooding',nf(r.fl)+'%'],['Tray efficiency',nf(r.ef*100)+'%'],['Top',nf(r.T[0],1)+' °C'],['Bottom',nf(r.T[r.N-1],1)+' °C']],t=(r.N-2>16?`The drawing shows 16 of the ${r.N-2} stages inside the column. `:'Every stage inside the column is drawn. ')+'Tray color is the liquid composition. Point at a tray to read it. Temperatures and stages are Aspen Plus results. Sizes, efficiency and flooding are correlations.';
+ else if(m=='cond')F=[['Duty',kw(r.Qc)],['Cooled by',u(r.cu)],['Vapor in',km(r.V[1])],['Condensing at',nf(r.T[0],1)+' °C'],['Reflux to column',km(r.R*D)],['Distillate out',km(D)],[cw?'Cooling water':'Cooling cost',cw?nf(r.Qc*3.6/(4.18*10),0)+' m³/h':usd(r.cw)+' / yr'],['Distillate purity',pct(r.xD)]],t='Duty, flows and temperature are Aspen Plus results.'+(cw?' Water flow is an estimate for a 10 °C rise, from 30 to 40 °C.':'')+' The reflux pump is drawn but not sized.';
+ else if(m=='reb')F=[['Duty',kw(r.Qr)],['Heated by',u(r.hu)],['Vapor to column',km(r.V[r.N-1])],['Boiling at',nf(r.T[r.N-1],1)+' °C'],['Boilup ratio',refl(r.bo)],['Bottoms out',km(100-D)],['Steam use',nf(r.Qr*3.6/hs_,2)+' t/h'],['Steam cost',usd(r.st*S.sp/100)+' / yr']],t='Duty, flows and temperature are Aspen Plus results. Steam use is an estimate from the latent heat of the steam. The bottoms pump is drawn but not sized.';
+ else F=[['Liquid flow',nf(l.q,1)+' m³/h'],['Pipe size',l.a.n],['Liquid speed',nf(l.v,2)+' m/s'],['Feed stage height',nf(l.z,1)+' m'],['Pump head',nf(l.h,1)+' m'],['Shaft power',nf(l.kw,2)+' kW'],['Motor size',(l.m<10?nf(l.m,2).replace(/0$/,''):nf(l.m))+' kW'],l.b?['Line after heater',l.b.n]:['Feed temperature',nf(l.T,0)+' °C']],t=(l.vf?`The pump moves liquid only, so a heater after it makes the ${l.vf==1?'vapor':nf(l.vf*100)+'% vapor'} this condition needs. `:r.f=='q=1.0'?'This feed is at its boiling point, so the drum sits above the pump to keep the liquid from flashing at the impeller. ':'')+'Pump and pipe sizes are estimates for this page, not Aspen results.';
+ $('d3').innerHTML=F.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');$('n3').textContent=t+' Point at or tap a part to see its name. Drag to turn the model. The layout is not to scale.'}
+function cams(){$('cams').querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',F3&&b.dataset.c==F3.mode))}
+function setv(v){S.v=v;$('stage').classList.toggle('v3',!!v);$('c3').hidden=$('p3').hidden=!v;$('vs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));if(v){if(ready)three()}else{F3&&F3.run(false);if(ready)draw(0)}save()}
+$('vs').onclick=e=>{const b=e.target.closest('button');if(b)setv(+b.dataset.v)};
+$('cams').onclick=e=>{const b=e.target.closest('button');if(!b||!F3||cur.bad)return;F3.view(b.dataset.c);cams();facts();if(still.matches)F3.run(true)};
+$('zm').onclick=e=>{const b=e.target.closest('button');if(b&&F3&&!cur.bad)F3.zoom(+b.dataset.z)};
+
+/* ---------- comparison ---------- */
+function compare(){
+ const k=S.met,ok=rows.filter(r=>!r.bad),mx=Math.max(...ok.map(r=>val(r,k)),1e-9),good=ok.filter(r=>okSpec(r)&&!flood(r));
+ const best=good.length?good.reduce((a,b)=>total(b)<total(a)?b:a):null,stack=k=='total'&&S.mode!=1;
+ $('find').textContent=!best?'No condition here meets the purity target without flooding':S.mode==1?`Reflux ${refl(best.R)} is the cheapest setting that still meets purity`:`Over ${S.yr} year${S.yr>1?'s':''}, ${S.mode==0?'reflux '+refl(best.R):FEED[best.f][0].toLowerCase()} costs least: ${usd(total(best))}${best.low?' with reflux raised to '+refl(best.R):''}${S.mode>1?', before any feed heating':''}`;
+ $('bleg').innerHTML=stack?'<span><i style="background:var(--cap)"></i>Capital</span><span><i style="background:var(--util)"></i>Utilities</span>':'';
+ $('bars').innerHTML=rows.map((r,i)=>{
+  const lab=S.mode<2?`Reflux ${refl(r.R)}`:FEED[r.f][0];if(r.bad)return `<button data-i="${i}" aria-pressed="${i==S.i}"><span>${lab}</span><span class="sub">No Aspen result</span></button>`;
+  const v=val(r,k),W2=f=>`max(2px,calc((100% - var(--lab,190px))*${(f/mx).toFixed(4)}))`;
+  const n=[r==best?(S.mode==1?'lowest on target':'lowest cost'):'',r.low?'reflux raised':'',flood(r)?'floods':'',okSpec(r)?'':'misses purity'].filter(Boolean).join(', ');
+  const seg=stack?`<i style="width:${W2(r.cap)};background:var(--cap)"></i><i class="e" style="width:${W2(v-r.cap)};background:var(--util)"></i>`:`<i class="e" style="width:${W2(v)};background:var(--${/total|util/.test(k)?'util':'cap'})"></i>`;
+  return `<button data-i="${i}" aria-pressed="${i==S.i}" title="${n}"><span>${lab}${n?`<small>${n}</small>`:''}</span><span class="t">${seg}<span>${fmt(v,k)}${n?` <em>${n}</em>`:''}</span></span></button>`}).join('');
+ $('yro').textContent=S.yr;$('spo').textContent=S.sp+'% of base';
+ $('bsrc').textContent={total:'Costs: Luyben-type correlations applied to Aspen duties and flows.',util:'Costs: utility prices applied to Aspen duties.',cap:'Costs: Luyben-type correlations applied to Aspen duties and flows.',fl:'Flooding: Fair correlation applied to Aspen flows. Above 100% the column cannot run.',H:'Sizes: correlations applied to Aspen flows.',D:'Sizes: correlations applied to Aspen flows.'}[k]||'Source: Aspen Plus V15.';
+ if(S.mode==1&&/total|cap/.test(k))$('bsrc').textContent+=' The column is already built, so its capital is the same on every slide and left out of the totals.';
+ if(S.mode>1)$('bsrc').textContent+=' Heating or cooling the feed upstream is not costed.';
+ const H=['Condition','Stages','Reflux','Distillate','Bottoms','Top °C','Bottom °C','Reboiler kW','Condenser kW','Trays','Height m','Diameter m','Flooding','Capital','Utilities / yr'];
+ $('tab').innerHTML='<thead><tr>'+H.map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+[name(r)+(r.low?' (reflux raised)':''),r.N].concat(r.bad?['no result',...Array(12).fill('')]:[refl(r.R),pct(r.xD),pct(r.xB),nf(r.T[0],1),nf(r.T[r.N-1],1),nf(r.Qr),nf(r.Qc),r.tr,nf(r.H,1),nf(r.D,2),nf(r.fl)+'%',usd(r.cap),usd(util(r))]).map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')+'</tbody>'}
+
+/* ---------- line charts ---------- */
+const ticks=(a,b,n=5)=>{const s=(b-a)/n,m=10**Math.floor(Math.log10(s)),q=[1,2,2.5,5,10].find(v=>v*m>=s)*m,o=[];for(let t=Math.ceil(a/q-1e-9)*q;t<=b+q*1e-6;t+=q)o.push(+t.toPrecision(10));return o};
+function eq(){const k=vle.filter(v=>v.k==M().k);return k.reduce((a,b)=>Math.abs(b.P-S.P)<Math.abs(a.P-S.P)?b:a)}
+let PF=null;
+function charts(){
+ const a=$('mt'),b=$('pf');[a,b].forEach(s=>s.setAttribute('viewBox',`0 0 ${s.clientWidth} ${s.clientHeight}`));
+ const r=cur;
+ { const W=a.clientWidth,H=a.clientHeight,l=44,t=26,n=Math.min(W-l-12,H-t-44),X=v=>l+v*n,Y=v=>t+n-v*n,e=eq();let s='';
+  for(const v of [0,.2,.4,.6,.8,1])s+=`<path d="M${X(v)} ${t}V${t+n}M${l} ${Y(v)}H${l+n}" stroke="var(--hair)"/><text x="${X(v)}" y="${t+n+18}" text-anchor="middle">${v}</text><text x="${l-8}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  s+=`<text x="${X(.5)}" y="${t+n+38}" text-anchor="middle">${cap1(M().a)} in liquid, x</text><text transform="translate(12 ${Y(.5)}) rotate(-90)" text-anchor="middle">In vapor, y</text>`;
+  s+=`<path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(1)}" stroke="var(--soft)" stroke-width="1.5"/><path d="M${X(0)} ${Y(0)}L${e.x.map((x,i)=>X(x)+' '+Y(e.y[i])).join('L')}L${X(1)} ${Y(1)}" fill="none" stroke="var(--cap)" stroke-width="2"/>`;
+  if(!r.bad){let d=`M${X(r.x[0])} ${Y(r.x[0])}`;for(let i=1;i<r.N;i++)d+=`H${X(r.x[i])}`.replace('H',`L${X(r.x[i-1])} ${Y(r.y[i])}H`);
+   s+=`<path d="${d}V${Y(r.x[r.N-1])}" fill="none" stroke="var(--util)" stroke-width="${r.N>100?1:1.75}" stroke-linejoin="round"/>`;
+   for(const [x,q] of [[r.xD,'Distillate'],[M().z,'Feed'],[r.xB,'Bottoms']]){s+=`<circle cx="${X(x)}" cy="${Y(x)}" r="4.5" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/>`;s+=x>.72?`<text class="b" x="${X(x)+4}" y="${Y(x)-11}" text-anchor="end">${q}</text>`:`<text class="b" x="${X(x)+(x<.05?20:9)}" y="${Y(x)+(x<.05?-1:14)}">${q}</text>`}
+   if(hs)s+=`<circle cx="${X(r.x[hs-1])}" cy="${Y(r.y[hs-1])}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/>`}
+  a.innerHTML=s;a.setAttribute('aria-label',`McCabe-Thiele diagram for ${M().a} and ${M().b} at ${pb(S.P)} bar`);
+  $('msrc').textContent=`Equilibrium at ${pb(S.P)} bar: Aspen Plus V15. Stages step through this slide's own column${M().k=='EBS'?', whose pressure rises 0.003 bar per stage, so lower stages sit slightly off the curve':''}.`}
+ { const W=b.clientWidth,H=b.clientHeight,l=44,t=10,R=W-14,B=H-44;PF=null;
+  $('pk').innerHTML=PK.map((p,i)=>`<button data-i="${i}" aria-pressed="${i==S.pk}">${p}</button>`).join('');
+  if(r.bad){b.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">No Aspen result for this condition</text>`;$('psrc').textContent='';return}
+  const se=[[['Temperature',r.T,'var(--cap)']],[[cap1(M().a)+' in liquid',r.x,'var(--cap)'],[cap1(M().a)+' in vapor',r.y,'var(--util)']],[['Liquid down',r.L,'var(--cap)'],['Vapor up',r.V,'var(--util)']]][S.pk];
+  const lo=S.pk==0?Math.min(...r.T):0,hi=S.pk==1?1:Math.max(...se.flatMap(s=>s[1])),pad=S.pk==0?Math.max((hi-lo)*.04,.5):0,x0=lo-pad,x1=S.pk==1?1:hi+(S.pk==2?hi*.04:pad),X=v=>l+(v-x0)/(x1-x0)*(R-l),Y=i=>t+(i-1)/(r.N-1)*(B-t);let s='';
+  for(const v of ticks(x0,x1,W<420?4:6))s+=`<path d="M${X(v)} ${t}V${B}" stroke="var(--hair)"/><text x="${X(v)}" y="${B+18}" text-anchor="middle">${nf(v,S.pk==1?1:Number.isInteger(v)?0:1)}</text>`;
+  s+=`<path d="M${l} ${Y(r.nf)}H${R}" stroke="var(--soft)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${R}" y="${Y(r.nf)-6}" text-anchor="end">Feed, stage ${r.nf}</text><text x="${l-8}" y="${Y(1)+5}" text-anchor="end">1</text><text x="${l-8}" y="${Y(r.N)+4}" text-anchor="end">${r.N}</text><text transform="translate(12 ${(t+B)/2}) rotate(-90)" text-anchor="middle">Stage, top to bottom</text><text x="${(l+R)/2}" y="${B+38}" text-anchor="middle">${['Temperature, °C','Mole fraction','Flow, kmol/h'][S.pk]}</text>`;
+  for(const [n,v,c] of se)s+=`<path d="M${v.map((q,i)=>[X(q),Y(i+1),i]).filter(p=>!(S.pk==2&&((n[0]=='V'&&p[2]==0)))).map(p=>p[0]+' '+p[1]).join('L')}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+  if(hs){s+=`<path d="M${l} ${Y(hs)}H${R}" stroke="var(--ink)"/>`;for(const [n,v,c] of se)if(!(n[0]=='V'&&S.pk==2&&hs==1))s+=`<circle cx="${X(v[hs-1])}" cy="${Y(hs)}" r="5" fill="${c}" stroke="var(--bg)" stroke-width="2"/>`}
+  b.innerHTML=s;b.setAttribute('aria-label',PK[S.pk]+' by stage');PF=q=>Math.max(1,Math.min(r.N,Math.round((q-t)/(B-t)*(r.N-1))+1));
+  $('psrc').innerHTML=(se.length>1?`<span class="leg" style="margin-bottom:6px">${se.map(q=>`<span><i class="ln" style="background:${q[2]}"></i>${q[0]}</span>`).join('')}</span>`:'')+(r.full?'Every stage is from Aspen Plus V15.':`${r.pr.length} of ${r.N} stages are printed Aspen results. The rest are calculated between them.`)}
+}
+function info(i){const r=cur,e=i==1?'Condenser':i==r.N?'Reboiler':i==r.nf?'Feed stage':'Stage';return [`${e}${e=='Stage'?' '+i:', stage '+i}: ${nf(r.T[i-1],1)} °C`,`Liquid ${pct(r.x[i-1])} ${M().a}, vapor ${pct(r.y[i-1])}`,r.full||r.pr.includes(i)?'Aspen result':'Calculated between Aspen stages']}
+function inspect(){if(cur.bad){$('sto').textContent='';return}const i=hs||+$('st').value,t=info(i);$('sto').textContent=t[0]+'. '+t[1]+'. '+t[2]+'.';$('st').setAttribute('aria-valuetext',t[0])}
+function hover(i,ev){if(i!==hs){hs=i;if(i)$('st').value=i;charts();inspect();if(still.matches)draw(0)}
+ const p=$('tip');if(i&&ev&&ev.pointerType!='touch'){p.hidden=false;p.textContent=info(i).join('\n');p.style.left=Math.min(innerWidth-p.offsetWidth-8,ev.clientX+16)+'px';p.style.top=Math.max(8,ev.clientY-p.offsetHeight-12)+'px'}else p.hidden=true}
+
+/* ---------- the column ---------- */
+const cv=$('col'),g=cv.getContext('2d');let W=0,H=0,tw=1,from=null,box=null,last=0,clock=0;
+const bub=Array.from({length:150},()=>({x:Math.random(),y:Math.random(),s:.6+Math.random()*.8,r:1+Math.random()*1.8}));
+function lim(){const o=data[M().k].filter(r=>!r.bad);return [Math.max(...o.map(r=>r.H)),Math.max(...o.map(r=>r.D)),Math.max(...o.map(r=>r.V[1]))]}
+function dim(r,l){const av=H-96-66;return {h:av*(.74+.26*r.H/l[0]),w:W*(W<420?.13:.11)+W*.14*r.D/l[1],f:(r.nf-1.5)/(r.N-2),r:r}}
+function tween(o){from=o&&data[M().k].includes(o)?o:null;tw=from&&!still.matches?0:1;draw(0)}
+const at=(a,f)=>{const p=f*(a.length-1),i=Math.floor(p);return a[i]+((a[i+1]??a[i])-a[i])*(p-i)};
+function pipe(p,c,w,dash){g.beginPath();p.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.lineJoin='round';g.lineCap='butt';g.setLineDash([]);g.strokeStyle='#06262b';g.lineWidth=w+4;g.stroke();g.strokeStyle=c;g.lineWidth=w;g.stroke();if(dash){g.setLineDash([3,11]);g.lineDashOffset=-clock*dash;g.strokeStyle='rgba(255,255,255,.75)';g.lineWidth=Math.max(1.5,w*.4);g.stroke();g.setLineDash([])}}
+function arrow(x,y,c){g.fillStyle=c;g.beginPath();g.moveTo(x+11,y);g.lineTo(x,y-7);g.lineTo(x,y+7);g.fill()}
+function place(){const d=devicePixelRatio||1;W=$('cv').clientWidth;H=$('cv').clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)}
+function draw(dt){
+ if(!W||!cur||S.v)return;g.clearRect(0,0,W,H);const gy=H-50;
+ g.fillStyle='#0a2d32';g.fillRect(0,gy,W,H-gy);
+ const bad=!!cur.bad;$('none').hidden=!bad;for(const i of ['lf','ld','lb','dims'])$(i).hidden=bad;
+ if(bad){box=null;$('none').textContent=S.mode==2?'Aspen did not converge at this condition, so there is no result to show.':'No solution here. The feed vapor is already more than this reflux can condense.';
+  const w=W*.17,h=(H-162)*.8,x=W*.4-w/2;g.strokeStyle='rgba(255,255,255,.35)';g.setLineDash([6,6]);g.lineWidth=2;g.beginPath();g.roundRect(x,gy-h-8,w,h,w*.4);g.stroke();g.setLineDash([]);return}
+ const l=lim(),B=dim(cur,l),A=from?dim(from,l):B,e=tw<1?1-(1-tw)**3:1,mix=(a,b)=>a+(b-a)*e,r=cur;
+ const w=mix(A.w,B.w),h=mix(A.h,B.h),ff=mix(A.f,B.f),cx=W*.4,x0=cx-w/2,yb=gy-12,yt=yb-h,hd=Math.min(w*.3,26),T=yt+hd,Bm=yb-hd,ih=Bm-T,n=r.N-2,p=ih/n,fy=T+ih*Math.max(.02,Math.min(.98,ff)),ex=W*(W<420?.72:.7);
+ const X=f=>{const v=at(r.x,f);return tw<1&&from?mix(at(from.x,f),v):v},Yv=f=>at(r.y,f);
+ box={x0:x0,w:w,T:T,p:p,n:n,yt:yt,yb:yb};
+ /* skirt */
+ g.fillStyle='#51757a';g.fillRect(x0+w*.12,yb-hd*.5,w*.76,gy-yb+hd*.5);
+ /* pipes */
+ const vt=rgb(X(0),1),vb=rgb(X(1),1),pw=W<420?5:7,ry=yb-hd*.2-6,cy=yt-22,dy=cy+34;
+ pipe([[cx,yt+4],[cx,cy],[ex-13,cy]],rgb(Yv(1/(r.N-1)),.8),pw,38);
+ pipe([[ex,cy+12],[ex,dy+4]],vt,pw,0);
+ pipe([[ex-24,dy+6],[x0+w+14,dy+6],[x0+w+14,Math.max(T+4,dy+6)],[x0+w-2,Math.max(T+4,dy+6)]],vt,pw,38);
+ pipe([[ex+24,dy+6],[W-22,dy+6]],vt,pw,38);arrow(W-23,dy+6,vt);
+ pipe([[cx,yb-6],[cx,gy+2],[ex,gy+2],[ex,ry+14]],vb,pw,38);
+ pipe([[ex,ry-14],[ex,ry-26],[x0+w-2,ry-26]],rgb(Yv(1),.8),pw,38);
+ pipe([[ex+30,ry+4],[W-22,ry+4]],vb,pw,38);arrow(W-23,ry+4,vb);
+ pipe([[8,fy],[x0-2,fy]],rgb(M().z),pw,38);arrow(x0-13,fy,rgb(M().z));
+ /* vessel */
+ g.save();g.beginPath();g.roundRect(x0,yt,w,h,[hd,hd,hd,hd]);g.clip();g.fillStyle='#12474e';g.fillRect(x0,yt,w,h);
+ g.fillStyle=rgb(Yv(1/(r.N-1)),.4);g.fillRect(x0,yt,w,hd);
+ const lq=Math.min(.8,.2+.35*r.fl/100+(r.fl>100?.12:0));
+ for(let i=0;i<n;i++){const f=(i+1)/(r.N-1),y=T+i*p;
+  if(p<7){g.fillStyle=rgb(X(f));g.fillRect(x0,y,w,p+.5);if(p>3){g.fillStyle='rgba(6,38,43,.45)';g.fillRect(x0,y+p-1,w,1)}continue}
+  g.fillStyle=rgb(Yv(f),.38);g.fillRect(x0,y,w,p+.5);
+  const lh=Math.max(3,p*lq),s=i%2,dc=w*.13,c=rgb(X(f));g.fillStyle=c;g.fillRect(x0+(s?dc:0),y+p-lh,w-dc,lh);
+  g.fillRect(s?x0+w-dc*.75:x0,y-p*.25,dc*.75,p*1.1);
+  g.fillStyle='#e6f0f0';g.fillRect(x0+(s?dc:0),y+p-1.5,w-dc,2);g.fillRect(s?x0+w-dc:x0+dc-1.5,y+p-lh-2,1.5,p*.45+lh)}
+ g.fillStyle=rgb(X(1));g.fillRect(x0,Bm,w,hd+2);
+ /* vapor bubbles */
+ const cnt=Math.round(30+120*Math.min(1,r.V[1]/l[2]));g.fillStyle='rgba(255,255,255,.6)';
+ for(let i=0;i<cnt;i++){const b=bub[i];b.y-=dt*.00011*b.s*(.6+r.fl/100);if(b.y<0){b.y=1;b.x=Math.random()}g.beginPath();g.arc(x0+6+b.x*(w-12)+Math.sin(b.y*40+i)*2,yt+6+b.y*(h-12),b.r,0,7);g.fill()}
+ const sh=g.createLinearGradient(x0,0,x0+w,0);sh.addColorStop(0,'rgba(0,20,24,.42)');sh.addColorStop(.25,'rgba(255,255,255,.2)');sh.addColorStop(.45,'rgba(255,255,255,0)');sh.addColorStop(1,'rgba(0,20,24,.5)');g.fillStyle=sh;g.fillRect(x0,yt,w,h);
+ g.restore();g.strokeStyle='#d9e8e8';g.lineWidth=2.5;g.beginPath();g.roundRect(x0,yt,w,h,hd);g.stroke();
+ /* exchangers and drum */
+ const hx=(x,y,c,a)=>{g.fillStyle='#e9f1f1';g.beginPath();g.arc(x,y,15,0,7);g.fill();g.strokeStyle=c;g.lineWidth=3;g.beginPath();g.moveTo(x-22,y+a*13);g.lineTo(x-6,y+a*2);g.lineTo(x+1,y-6);g.lineTo(x+6,y+5);g.lineTo(x+22,y-a*13);g.stroke()};
+ g.fillStyle=vt;g.beginPath();g.roundRect(ex-26,dy-2,52,17,8);g.fill();g.strokeStyle='#d9e8e8';g.lineWidth=2;g.stroke();
+ hx(ex,cy,'#2b8fd0',1);
+ g.fillStyle=vb;g.beginPath();g.roundRect(ex-30,ry-13,60,28,13);g.fill();g.strokeStyle='#d9e8e8';g.lineWidth=2;g.stroke();
+ g.strokeStyle='#fff';g.lineWidth=2.5;g.beginPath();g.moveTo(ex-20,ry-2);g.lineTo(ex+20,ry-2);g.lineTo(ex+20,ry+6);g.lineTo(ex-20,ry+6);g.stroke();
+ if(hs){let a,b,c,d;if(hs==1)[a,b,c,d]=[ex-29,dy-5,58,23];else if(hs==r.N)[a,b,c,d]=[ex-34,ry-17,68,36];else [a,b,c,d]=[x0-4,T+(hs-2)*p-1,w+8,Math.max(p,3)+2];g.strokeStyle='#fff';g.lineWidth=2.5;g.strokeRect(a,b,c,d)}
+ /* labels */
+ const u=s=>esc(s.replace(/ \(.*/,'')).toLowerCase().replace(/^(lp|mp|hp)/,q=>q.toUpperCase()),F=100,D=F*(M().z-M().xB)/(M().xD-M().xB);
+ if(tw>=1||dt==0||!place.k||place.k!==r){place.k=r;
+  const vf=r.f[0]=='q'?1-+r.f.slice(2):null,ft=r.ft!=null?r.ft:null;
+  $('lf').innerHTML=`<b>Feed</b><span>${F} kmol/h</span><span>${pct(M().z).replace('.0','')} ${M().a}</span><span>${ft!=null?nf(ft)+' °C':vf?nf(vf*100)+'% vapor':'boiling liquid'}</span>`;
+  $('ld').innerHTML=`<b>Distillate ${pct(r.xD)}</b><span>${M().a}, ${nf(D,1)} kmol/h</span><span>${nf(r.T[0],1)} °C</span><span>${nf(r.Qc)} kW to ${u(r.cu)}</span>`;
+  $('lb').innerHTML=`<b>Bottoms ${pct(1-r.xB)}</b><span>${M().b}, ${nf(F-D,1)} kmol/h</span><span>${nf(r.T[r.N-1],1)} °C</span><span>${nf(r.Qr)} kW from ${u(r.hu)}</span>`;
+  $('dims').textContent=`${nf(r.H,1)} m tall, ${nf(r.D,2)} m wide, ${r.tr} real trays`;
+  cv.setAttribute('aria-label',`Column with ${r.N} stages, distillate ${pct(r.xD)} ${M().a}, bottoms ${pct(1-r.xB)} ${M().b}`)}
+ const lx=x0+w+(W<420?26:34),q=$('lf'),fb=fy-8-q.offsetHeight;q.style.left='12px';q.style.width=Math.max(60,x0-20)+'px';q.style.top=(fb<4?fy+10:fb)+'px';
+ $('ld').style.left=$('lb').style.left=lx+'px';$('ld').style.width=$('lb').style.width=W-lx-6+'px';$('ld').style.top=dy+22+'px';$('lb').style.top=ry-34-$('lb').offsetHeight+'px';$('dims').style.top=gy+15+'px'}
+function frame(t){const dt=Math.min(50,t-last);last=t;if(seen&&ready&&!document.hidden){clock+=dt/1000;if(tw<1)tw=Math.min(1,tw+dt/650);if(!still.matches)draw(dt||1)}requestAnimationFrame(frame)}
+let seen=true;const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(F3&&S.v&&ready&&!cur.bad)F3.run(seen)});io.observe($('cv'));
+const ro=new ResizeObserver(()=>{place();if(F3&&S.v)F3.resize();if(ready){draw(0);charts();const d=$('deck');lock=performance.now()+200;d.scrollTo({left:S.i*d.clientWidth,behavior:'instant'})}});ro.observe($('cv'));ro.observe($('mt'));ro.observe($('deck'));
+
+/* ---------- events ---------- */
+function stop(){clearInterval(playing);playing=0;$('pt').textContent='Play'}
+$('mix').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;try{history.replaceState(null,'','#'+MIX[i].id)}catch(x){}pick(i);$('mix').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+addEventListener('hashchange',()=>{const i=MIX.findIndex(m=>'#'+m.id==location.hash);if(i>=0&&i!=S.mix)pick(i)});
+$('mode').onchange=e=>{stop();S.mode=+e.target.value;S.i=null;S.pin=null;if(ready)study()};
+$('ps').onclick=e=>{const b=e.target.closest('button');if(b){stop();S.P=+b.dataset.p;if(S.mode<2)S.i=null;study();$('ps').querySelector('[aria-pressed=true]').focus()}};
+$('prev').onclick=()=>{stop();go(S.i-1)};$('next').onclick=()=>{stop();go(S.i+1)};
+$('play').onclick=()=>{if(playing)return stop();if(!ready)return;if(S.i==rows.length-1)go(0);$('pt').textContent='Pause';playing=setInterval(()=>S.i<rows.length-1?go(S.i+1):stop(),2200)};
+$('deck').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();stop();go(S.i+d)}};
+/* only a person's own swipe or wheel changes the slide; a resize just realigns it */
+let sc,byHand=0;for(const n of ['pointerdown','touchmove','touchend','wheel'])$('deck').addEventListener(n,()=>{byHand=performance.now()},{passive:true});
+$('deck').onscroll=()=>{clearTimeout(sc);sc=setTimeout(()=>{if(performance.now()<lock||!ready)return;const d=$('deck');if(performance.now()-byHand>2500){d.scrollTo({left:S.i*d.clientWidth,behavior:'instant'});return}const i=Math.round(d.scrollLeft/d.clientWidth);if(i!=S.i){stop();go(i)}},90)};
+$('bars').onclick=e=>{const b=e.target.closest('button');if(b){stop();const i=+b.dataset.i;go(i);$('bars').children[i].focus({preventScroll:true})}};
+$('pk').onclick=e=>{const b=e.target.closest('button');if(b){S.pk=+b.dataset.i;charts();save();$('pk').children[S.pk].focus()}};
+$('pin').onclick=()=>{S.pin=S.pin?null:{n:name(cur)+' at '+pb(S.P)+' bar',r:{cap:cur.cap,st:cur.st,cw:cur.cw,Qr:cur.Qr,Qc:cur.Qc,rec:cur.rec}};money();save()};
+$('cmp').onclick=()=>{if(ready)self.compareWith({k:M().k,s:S.mode,P:S.P,...(S.mode<2?{m:cur.m}:{f:cur.f})})};
+$('met').innerHTML=Object.entries(MET).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('met').onchange=e=>{S.met=e.target.value;compare();save()};
+$('yr').oninput=e=>{S.yr=+e.target.value;if(ready){money();compare();save()}};$('sp').oninput=e=>{S.sp=+e.target.value;if(ready){if(S.v&&F3&&!cur.bad)facts();money();compare();save()}};
+$('st').oninput=e=>hover(+e.target.value);$('st').onblur=()=>hover(null);
+cv.onpointermove=cv.onpointerdown=e=>{if(!box||cur.bad)return;const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;hover(x>box.x0-14&&x<box.x0+box.w+14&&y>box.yt&&y<box.yb?Math.max(2,Math.min(cur.N-1,Math.floor((y-box.T)/box.p)+2)):null,e)};
+cv.onpointerleave=e=>{if(e.pointerType!='touch')hover(null)};
+$('pf').onpointermove=$('pf').onpointerdown=e=>{if(PF)hover(PF(e.clientY-$('pf').getBoundingClientRect().top),e)};$('pf').onpointerleave=()=>hover(null);
+
+function start(d){
+ let o={};try{o=JSON.parse(localStorage.getItem('bdx'))||{}}catch(e){}
+ o=Object.assign({},o,d&&d.S);for(const k in S)if(o[k]!==undefined)S[k]=o[k];
+ if(!MIX[S.mix])S.mix=0;if(!(S.mode in [0,1,2,3]))S.mode=0;if(!MET[S.met])S.met='total';if(!PK[S.pk])S.pk=0;
+ const h=MIX.findIndex(m=>'#'+m.id==location.hash);let keep=S.P!=null;if(h>=0&&h!=S.mix){S.mix=h;keep=false}
+ $('met').value=S.met;$('yr').value=S.yr;$('sp').value=S.sp;$('mode').value=S.mode;menu();setv(S.v?1:0);
+ fetch('data/vle.json').then(r=>r.json()).then(v=>{vle=v;return pick(S.mix,keep)}).then(()=>requestAnimationFrame(frame)).catch(()=>{$('find').textContent='The Aspen results did not load. Reload the page to try again.'})}
+start({});
+}
+</script><script src="more.js"></script><script src="compare.js"></script></body></html>
