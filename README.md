@@ -1,5 +1,7 @@
 # Separation process explorer
 
+By Angel Mora
+
 An interactive page for exploring distillation, absorption, steam stripping, liquid-liquid extraction and flash separation. Pick a unit and a condition to see how purity, energy use and cost change, in 2D and 3D.
 
 - Process results come from Aspen Plus V15 simulations.

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Separation process explorer</title>
+<meta name="author" content="Angel Mora">
 <meta name="description" content="Interactive explorer of distillation, absorption, stripping, extraction and flash, built on Aspen Plus results. See how each design choice changes purity, energy use and cost, in 2D and 3D.">
 <meta property="og:title" content="Separation process explorer"><meta property="og:type" content="website">
 <meta property="og:description" content="Explore distillation, absorption, extraction and flash designs built on Aspen Plus results, in 2D and 3D.">
@@ -100,8 +101,9 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 @media(max-width:680px){h1{font-size:30px}h2{font-size:27px}header .sub{font-size:14px}#bench{grid-template-columns:minmax(0,1fr)}#side{border-left:0}#cv{flex-basis:470px}.two,#ctl{grid-template-columns:minmax(0,1fr)}#notes ul{columns:1}
 .lab{font-size:13px}#d3{grid-template-columns:repeat(2,minmax(0,1fr))}.lab b{font-size:14px}#bars button{grid-template-columns:104px minmax(0,1fr);gap:8px;padding:4px}#bars{--lab:66px}#bars .t em{display:none}#bars small{display:block;font-size:13px;color:var(--soft);line-height:1.2}#bars button{font-size:14px}.ch svg{height:330px}.sl{min-height:190px}}
 #notes a{color:inherit}
+#who p{font-size:15px;font-weight:500;margin-top:4px}#who a{color:inherit;display:inline-block;padding:4px 0}
 </style><link rel="stylesheet" href="more.css"><link rel="stylesheet" href="compare.css"></head><body>
-<header><h1>Separation process explorer</h1><p class="sub">Aspen Plus V15 results for a 100 kmol/h feed</p></header>
+<header><div id="who"><h1>Separation process explorer</h1><p>By Angel Mora</p></div><p class="sub">Aspen Plus V15 results for a 100 kmol/h feed</p></header>
 <nav id="tabs" aria-label="Technique"><a href="#benzene-toluene">Distillation</a><a href="#absorber">Absorption and stripping</a><a href="#extraction-column">Extraction</a><a href="#flash">Flash</a><a href="#compare">Compare</a></nav>
 <main id="dist">
 <section id="bench">
