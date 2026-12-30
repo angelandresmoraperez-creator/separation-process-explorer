@@ -16,7 +16,7 @@ Python 3 with the packages in `requirements.txt`:
 
     pip install -r requirements.txt
 
-Run each script from the folder it is in.
+Run each script from the folder it is in. The step 1 `make_aspen_*.py` scripts take the output folder as an argument, for example `python make_aspen_inputs.py ../aspen` or `python make_aspen_design.py final ../aspen/design`. `make_workbook.py` takes the output file name.
 
 ## step1-binary-distillation
 
