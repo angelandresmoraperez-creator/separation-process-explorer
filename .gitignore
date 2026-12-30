@@ -1,0 +1,7 @@
+__pycache__/
+*.xlsx
+code/step1-binary-distillation/data/
+code/**/reports/
+code/**/par_reports/
+code/step1-binary-distillation/aspen/gui/
+code/step3-more-separations/data/

@@ -9,4 +9,6 @@ An interactive page for exploring distillation, absorption, steam stripping, liq
 - Methods, price sources and limits are listed at the bottom of each technique's page.
 - Built with AI-assisted development in plain HTML, CSS and JavaScript, with three.js for the 3D views.
 
+The Python scripts and Aspen input files that produced the data are in [`code/`](code), with a guide to how they fit together.
+
 To run it locally, serve this folder with any static web server, for example `python3 -m http.server`.

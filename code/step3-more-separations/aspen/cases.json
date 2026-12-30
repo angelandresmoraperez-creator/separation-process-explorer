@@ -1,0 +1,15539 @@
+[
+{
+"file": "ABS",
+"block": "C0",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 30,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C1",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 40,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C2",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 50,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C3",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 60,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C4",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 70,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C5",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 80,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C6",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 90,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C7",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C8",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 120,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C9",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 140,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C10",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 170,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C11",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 200,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C12",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 250,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C13",
+"tech": "ABS",
+"study": "water",
+"P": 1,
+"N": 6,
+"water": 300,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C14",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 30,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C15",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 40,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C16",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 50,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C17",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 60,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C18",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 70,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C19",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 80,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C20",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 90,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C21",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C22",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 120,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C23",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 140,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C24",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 170,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C25",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 200,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C26",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 250,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C27",
+"tech": "ABS",
+"study": "water",
+"P": 1.5,
+"N": 6,
+"water": 300,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C28",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 30,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C29",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 40,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C30",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 50,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C31",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 60,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C32",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 70,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C33",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 80,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C34",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 90,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C35",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C36",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 120,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C37",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 140,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C38",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 170,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C39",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 200,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C40",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 250,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C41",
+"tech": "ABS",
+"study": "water",
+"P": 2,
+"N": 6,
+"water": 300,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C42",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 30,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C43",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 40,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C44",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 50,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C45",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 60,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C46",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 70,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C47",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 80,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C48",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 90,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C49",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C50",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 120,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C51",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 140,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C52",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 170,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C53",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 200,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C54",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 250,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C55",
+"tech": "ABS",
+"study": "water",
+"P": 3,
+"N": 6,
+"water": 300,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C56",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 30,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C57",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 40,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C58",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 50,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C59",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 60,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C60",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 70,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C61",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 80,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C62",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 90,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C63",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C64",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 120,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C65",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 140,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C66",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 170,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C67",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 200,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C68",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 250,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C69",
+"tech": "ABS",
+"study": "water",
+"P": 5,
+"N": 6,
+"water": 300,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C70",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 2,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C71",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 3,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C72",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 4,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C73",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 5,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C74",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C75",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 7,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C76",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 8,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C77",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 10,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C78",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 12,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C79",
+"tech": "ABS",
+"study": "stages",
+"P": 1,
+"N": 15,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C80",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 2,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C81",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 3,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C82",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 4,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C83",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 5,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C84",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C85",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 7,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C86",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 8,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C87",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 10,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C88",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 12,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C89",
+"tech": "ABS",
+"study": "stages",
+"P": 1.5,
+"N": 15,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C90",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 2,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C91",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 3,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C92",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 4,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C93",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 5,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C94",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C95",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 7,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C96",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 8,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C97",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 10,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C98",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 12,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C99",
+"tech": "ABS",
+"study": "stages",
+"P": 2,
+"N": 15,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C100",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 2,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C101",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 3,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C102",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 4,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C103",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 5,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C104",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C105",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 7,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C106",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 8,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C107",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 10,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C108",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 12,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C109",
+"tech": "ABS",
+"study": "stages",
+"P": 3,
+"N": 15,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C110",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 2,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C111",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 3,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C112",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 4,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C113",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 5,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C114",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C115",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 7,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C116",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 8,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C117",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 10,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C118",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 12,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C119",
+"tech": "ABS",
+"study": "stages",
+"P": 5,
+"N": 15,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C120",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 5
+},
+{
+"file": "ABS",
+"block": "C121",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C122",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 15
+},
+{
+"file": "ABS",
+"block": "C123",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 20
+},
+{
+"file": "ABS",
+"block": "C124",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 25
+},
+{
+"file": "ABS",
+"block": "C125",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 30
+},
+{
+"file": "ABS",
+"block": "C126",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 35
+},
+{
+"file": "ABS",
+"block": "C127",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 40
+},
+{
+"file": "ABS",
+"block": "C128",
+"tech": "ABS",
+"study": "temp",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 50
+},
+{
+"file": "ABS",
+"block": "C129",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 5
+},
+{
+"file": "ABS",
+"block": "C130",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C131",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 15
+},
+{
+"file": "ABS",
+"block": "C132",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 20
+},
+{
+"file": "ABS",
+"block": "C133",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 25
+},
+{
+"file": "ABS",
+"block": "C134",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 30
+},
+{
+"file": "ABS",
+"block": "C135",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 35
+},
+{
+"file": "ABS",
+"block": "C136",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 40
+},
+{
+"file": "ABS",
+"block": "C137",
+"tech": "ABS",
+"study": "temp",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 50
+},
+{
+"file": "ABS",
+"block": "C138",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 5
+},
+{
+"file": "ABS",
+"block": "C139",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C140",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 15
+},
+{
+"file": "ABS",
+"block": "C141",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 20
+},
+{
+"file": "ABS",
+"block": "C142",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 25
+},
+{
+"file": "ABS",
+"block": "C143",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 30
+},
+{
+"file": "ABS",
+"block": "C144",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 35
+},
+{
+"file": "ABS",
+"block": "C145",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 40
+},
+{
+"file": "ABS",
+"block": "C146",
+"tech": "ABS",
+"study": "temp",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 50
+},
+{
+"file": "ABS",
+"block": "C147",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 5
+},
+{
+"file": "ABS",
+"block": "C148",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C149",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 15
+},
+{
+"file": "ABS",
+"block": "C150",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 20
+},
+{
+"file": "ABS",
+"block": "C151",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 25
+},
+{
+"file": "ABS",
+"block": "C152",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 30
+},
+{
+"file": "ABS",
+"block": "C153",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 35
+},
+{
+"file": "ABS",
+"block": "C154",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 40
+},
+{
+"file": "ABS",
+"block": "C155",
+"tech": "ABS",
+"study": "temp",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 50
+},
+{
+"file": "ABS",
+"block": "C156",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 5
+},
+{
+"file": "ABS",
+"block": "C157",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C158",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 15
+},
+{
+"file": "ABS",
+"block": "C159",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 20
+},
+{
+"file": "ABS",
+"block": "C160",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 25
+},
+{
+"file": "ABS",
+"block": "C161",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 30
+},
+{
+"file": "ABS",
+"block": "C162",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 35
+},
+{
+"file": "ABS",
+"block": "C163",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 40
+},
+{
+"file": "ABS",
+"block": "C164",
+"tech": "ABS",
+"study": "temp",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 50
+},
+{
+"file": "ABS",
+"block": "C165",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.005,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C166",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.01,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C167",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.02,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C168",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C169",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.045,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C170",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.06,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C171",
+"tech": "ABS",
+"study": "load",
+"P": 1,
+"N": 6,
+"water": 100,
+"y_in": 0.08,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C172",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.005,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C173",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.01,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C174",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.02,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C175",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C176",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.045,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C177",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.06,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C178",
+"tech": "ABS",
+"study": "load",
+"P": 1.5,
+"N": 6,
+"water": 100,
+"y_in": 0.08,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C179",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.005,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C180",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.01,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C181",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.02,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C182",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C183",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.045,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C184",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.06,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C185",
+"tech": "ABS",
+"study": "load",
+"P": 2,
+"N": 6,
+"water": 100,
+"y_in": 0.08,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C186",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.005,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C187",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.01,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C188",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.02,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C189",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C190",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.045,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C191",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.06,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C192",
+"tech": "ABS",
+"study": "load",
+"P": 3,
+"N": 6,
+"water": 100,
+"y_in": 0.08,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C193",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.005,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C194",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.01,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C195",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.02,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C196",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.032,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C197",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.045,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C198",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.06,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "C199",
+"tech": "ABS",
+"study": "load",
+"P": 5,
+"N": 6,
+"water": 100,
+"y_in": 0.08,
+"Tw": 10
+},
+{
+"file": "ABS",
+"block": "K0",
+"tech": "ABS",
+"study": "compressor",
+"P": 1.5
+},
+{
+"file": "ABS",
+"block": "H0",
+"tech": "ABS",
+"study": "gas cooler",
+"P": 1.5
+},
+{
+"file": "ABS",
+"block": "K1",
+"tech": "ABS",
+"study": "compressor",
+"P": 2
+},
+{
+"file": "ABS",
+"block": "H1",
+"tech": "ABS",
+"study": "gas cooler",
+"P": 2
+},
+{
+"file": "ABS",
+"block": "K2",
+"tech": "ABS",
+"study": "compressor",
+"P": 3
+},
+{
+"file": "ABS",
+"block": "H2",
+"tech": "ABS",
+"study": "gas cooler",
+"P": 3
+},
+{
+"file": "ABS",
+"block": "K3",
+"tech": "ABS",
+"study": "compressor",
+"P": 5
+},
+{
+"file": "ABS",
+"block": "H3",
+"tech": "ABS",
+"study": "gas cooler",
+"P": 5
+},
+{
+"file": "STR",
+"block": "C0",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 3,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K0",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 0
+},
+{
+"file": "STR",
+"block": "C1",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K1",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 1
+},
+{
+"file": "STR",
+"block": "C2",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 5,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K2",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 2
+},
+{
+"file": "STR",
+"block": "C3",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K3",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 3
+},
+{
+"file": "STR",
+"block": "C4",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 7,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K4",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 4
+},
+{
+"file": "STR",
+"block": "C5",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 7.4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K5",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 5
+},
+{
+"file": "STR",
+"block": "C6",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K6",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 6
+},
+{
+"file": "STR",
+"block": "C7",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K7",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 7
+},
+{
+"file": "STR",
+"block": "C8",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 9,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K8",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 8
+},
+{
+"file": "STR",
+"block": "C9",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K9",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 9
+},
+{
+"file": "STR",
+"block": "C10",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 12,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K10",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 10
+},
+{
+"file": "STR",
+"block": "C11",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K11",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 11
+},
+{
+"file": "STR",
+"block": "C12",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K12",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 12
+},
+{
+"file": "STR",
+"block": "C13",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 25,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K13",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 13
+},
+{
+"file": "STR",
+"block": "C14",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 30,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K14",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 14
+},
+{
+"file": "STR",
+"block": "C15",
+"tech": "STR",
+"study": "steam",
+"P": 1,
+"N": 6,
+"steam": 40,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K15",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 15
+},
+{
+"file": "STR",
+"block": "C16",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 3,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K16",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 16
+},
+{
+"file": "STR",
+"block": "C17",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K17",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 17
+},
+{
+"file": "STR",
+"block": "C18",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 5,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K18",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 18
+},
+{
+"file": "STR",
+"block": "C19",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K19",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 19
+},
+{
+"file": "STR",
+"block": "C20",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 7,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K20",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 20
+},
+{
+"file": "STR",
+"block": "C21",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 7.4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K21",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 21
+},
+{
+"file": "STR",
+"block": "C22",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K22",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 22
+},
+{
+"file": "STR",
+"block": "C23",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K23",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 23
+},
+{
+"file": "STR",
+"block": "C24",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 9,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K24",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 24
+},
+{
+"file": "STR",
+"block": "C25",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K25",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 25
+},
+{
+"file": "STR",
+"block": "C26",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 12,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K26",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 26
+},
+{
+"file": "STR",
+"block": "C27",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K27",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 27
+},
+{
+"file": "STR",
+"block": "C28",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K28",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 28
+},
+{
+"file": "STR",
+"block": "C29",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 25,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K29",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 29
+},
+{
+"file": "STR",
+"block": "C30",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 30,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K30",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 30
+},
+{
+"file": "STR",
+"block": "C31",
+"tech": "STR",
+"study": "steam",
+"P": 1.5,
+"N": 6,
+"steam": 40,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K31",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 31
+},
+{
+"file": "STR",
+"block": "C32",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 3,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K32",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 32
+},
+{
+"file": "STR",
+"block": "C33",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K33",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 33
+},
+{
+"file": "STR",
+"block": "C34",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 5,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K34",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 34
+},
+{
+"file": "STR",
+"block": "C35",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K35",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 35
+},
+{
+"file": "STR",
+"block": "C36",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 7,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K36",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 36
+},
+{
+"file": "STR",
+"block": "C37",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 7.4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K37",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 37
+},
+{
+"file": "STR",
+"block": "C38",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K38",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 38
+},
+{
+"file": "STR",
+"block": "C39",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K39",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 39
+},
+{
+"file": "STR",
+"block": "C40",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 9,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K40",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 40
+},
+{
+"file": "STR",
+"block": "C41",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K41",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 41
+},
+{
+"file": "STR",
+"block": "C42",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 12,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K42",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 42
+},
+{
+"file": "STR",
+"block": "C43",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K43",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 43
+},
+{
+"file": "STR",
+"block": "C44",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K44",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 44
+},
+{
+"file": "STR",
+"block": "C45",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 25,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K45",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 45
+},
+{
+"file": "STR",
+"block": "C46",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 30,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K46",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 46
+},
+{
+"file": "STR",
+"block": "C47",
+"tech": "STR",
+"study": "steam",
+"P": 2,
+"N": 6,
+"steam": 40,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K47",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 47
+},
+{
+"file": "STR",
+"block": "C48",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 3,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K48",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 48
+},
+{
+"file": "STR",
+"block": "C49",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K49",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 49
+},
+{
+"file": "STR",
+"block": "C50",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 5,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K50",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 50
+},
+{
+"file": "STR",
+"block": "C51",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K51",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 51
+},
+{
+"file": "STR",
+"block": "C52",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 7,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K52",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 52
+},
+{
+"file": "STR",
+"block": "C53",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 7.4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K53",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 53
+},
+{
+"file": "STR",
+"block": "C54",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K54",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 54
+},
+{
+"file": "STR",
+"block": "C55",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K55",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 55
+},
+{
+"file": "STR",
+"block": "C56",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 9,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K56",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 56
+},
+{
+"file": "STR",
+"block": "C57",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K57",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 57
+},
+{
+"file": "STR",
+"block": "C58",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 12,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K58",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 58
+},
+{
+"file": "STR",
+"block": "C59",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K59",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 59
+},
+{
+"file": "STR",
+"block": "C60",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K60",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 60
+},
+{
+"file": "STR",
+"block": "C61",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 25,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K61",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 61
+},
+{
+"file": "STR",
+"block": "C62",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 30,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K62",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 62
+},
+{
+"file": "STR",
+"block": "C63",
+"tech": "STR",
+"study": "steam",
+"P": 3,
+"N": 6,
+"steam": 40,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K63",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 63
+},
+{
+"file": "STR",
+"block": "C64",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 3,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K64",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 64
+},
+{
+"file": "STR",
+"block": "C65",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K65",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 65
+},
+{
+"file": "STR",
+"block": "C66",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 5,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K66",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 66
+},
+{
+"file": "STR",
+"block": "C67",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K67",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 67
+},
+{
+"file": "STR",
+"block": "C68",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 7,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K68",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 68
+},
+{
+"file": "STR",
+"block": "C69",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 7.4,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K69",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 69
+},
+{
+"file": "STR",
+"block": "C70",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K70",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 70
+},
+{
+"file": "STR",
+"block": "C71",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K71",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 71
+},
+{
+"file": "STR",
+"block": "C72",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 9,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K72",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 72
+},
+{
+"file": "STR",
+"block": "C73",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K73",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 73
+},
+{
+"file": "STR",
+"block": "C74",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 12,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K74",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 74
+},
+{
+"file": "STR",
+"block": "C75",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K75",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 75
+},
+{
+"file": "STR",
+"block": "C76",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K76",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 76
+},
+{
+"file": "STR",
+"block": "C77",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 25,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K77",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 77
+},
+{
+"file": "STR",
+"block": "C78",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 30,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K78",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 78
+},
+{
+"file": "STR",
+"block": "C79",
+"tech": "STR",
+"study": "steam",
+"P": 5,
+"N": 6,
+"steam": 40,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K79",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 79
+},
+{
+"file": "STR",
+"block": "C80",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 2,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K80",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 80
+},
+{
+"file": "STR",
+"block": "C81",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 3,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K81",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 81
+},
+{
+"file": "STR",
+"block": "C82",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 4,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K82",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 82
+},
+{
+"file": "STR",
+"block": "C83",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 5,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K83",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 83
+},
+{
+"file": "STR",
+"block": "C84",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K84",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 84
+},
+{
+"file": "STR",
+"block": "C85",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 7,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K85",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 85
+},
+{
+"file": "STR",
+"block": "C86",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 8,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K86",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 86
+},
+{
+"file": "STR",
+"block": "C87",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 10,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K87",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 87
+},
+{
+"file": "STR",
+"block": "C88",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 12,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K88",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 88
+},
+{
+"file": "STR",
+"block": "C89",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 15,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K89",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 89
+},
+{
+"file": "STR",
+"block": "C90",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 2,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K90",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 90
+},
+{
+"file": "STR",
+"block": "C91",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 3,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K91",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 91
+},
+{
+"file": "STR",
+"block": "C92",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 4,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K92",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 92
+},
+{
+"file": "STR",
+"block": "C93",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 5,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K93",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 93
+},
+{
+"file": "STR",
+"block": "C94",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K94",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 94
+},
+{
+"file": "STR",
+"block": "C95",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 7,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K95",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 95
+},
+{
+"file": "STR",
+"block": "C96",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 8,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K96",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 96
+},
+{
+"file": "STR",
+"block": "C97",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 10,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K97",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 97
+},
+{
+"file": "STR",
+"block": "C98",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 12,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K98",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 98
+},
+{
+"file": "STR",
+"block": "C99",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 15,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K99",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 99
+},
+{
+"file": "STR",
+"block": "C100",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 2,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K100",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 100
+},
+{
+"file": "STR",
+"block": "C101",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 3,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K101",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 101
+},
+{
+"file": "STR",
+"block": "C102",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 4,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K102",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 102
+},
+{
+"file": "STR",
+"block": "C103",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 5,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K103",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 103
+},
+{
+"file": "STR",
+"block": "C104",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K104",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 104
+},
+{
+"file": "STR",
+"block": "C105",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 7,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K105",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 105
+},
+{
+"file": "STR",
+"block": "C106",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 8,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K106",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 106
+},
+{
+"file": "STR",
+"block": "C107",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 10,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K107",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 107
+},
+{
+"file": "STR",
+"block": "C108",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 12,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K108",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 108
+},
+{
+"file": "STR",
+"block": "C109",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 15,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K109",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 109
+},
+{
+"file": "STR",
+"block": "C110",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 2,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K110",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 110
+},
+{
+"file": "STR",
+"block": "C111",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 3,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K111",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 111
+},
+{
+"file": "STR",
+"block": "C112",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 4,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K112",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 112
+},
+{
+"file": "STR",
+"block": "C113",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 5,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K113",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 113
+},
+{
+"file": "STR",
+"block": "C114",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K114",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 114
+},
+{
+"file": "STR",
+"block": "C115",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 7,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K115",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 115
+},
+{
+"file": "STR",
+"block": "C116",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 8,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K116",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 116
+},
+{
+"file": "STR",
+"block": "C117",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 10,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K117",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 117
+},
+{
+"file": "STR",
+"block": "C118",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 12,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K118",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 118
+},
+{
+"file": "STR",
+"block": "C119",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 15,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K119",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 119
+},
+{
+"file": "STR",
+"block": "C120",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 2,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K120",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 120
+},
+{
+"file": "STR",
+"block": "C121",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 3,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K121",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 121
+},
+{
+"file": "STR",
+"block": "C122",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 4,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K122",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 122
+},
+{
+"file": "STR",
+"block": "C123",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 5,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K123",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 123
+},
+{
+"file": "STR",
+"block": "C124",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K124",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 124
+},
+{
+"file": "STR",
+"block": "C125",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 7,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K125",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 125
+},
+{
+"file": "STR",
+"block": "C126",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 8,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K126",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 126
+},
+{
+"file": "STR",
+"block": "C127",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 10,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K127",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 127
+},
+{
+"file": "STR",
+"block": "C128",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 12,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K128",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 128
+},
+{
+"file": "STR",
+"block": "C129",
+"tech": "STR",
+"study": "stages",
+"P": 1,
+"N": 15,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K129",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 129
+},
+{
+"file": "STR",
+"block": "C130",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 25,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K130",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 130
+},
+{
+"file": "STR",
+"block": "C131",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 40,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K131",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 131
+},
+{
+"file": "STR",
+"block": "C132",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 55,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K132",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 132
+},
+{
+"file": "STR",
+"block": "C133",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 65,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K133",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 133
+},
+{
+"file": "STR",
+"block": "C134",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 75,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K134",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 134
+},
+{
+"file": "STR",
+"block": "C135",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 80,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K135",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 135
+},
+{
+"file": "STR",
+"block": "C136",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K136",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 136
+},
+{
+"file": "STR",
+"block": "C137",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 90,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K137",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 137
+},
+{
+"file": "STR",
+"block": "C138",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 6,
+"Tf": 95,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K138",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 138
+},
+{
+"file": "STR",
+"block": "C139",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 25,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K139",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 139
+},
+{
+"file": "STR",
+"block": "C140",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 40,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K140",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 140
+},
+{
+"file": "STR",
+"block": "C141",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 55,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K141",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 141
+},
+{
+"file": "STR",
+"block": "C142",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 65,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K142",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 142
+},
+{
+"file": "STR",
+"block": "C143",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 75,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K143",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 143
+},
+{
+"file": "STR",
+"block": "C144",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 80,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K144",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 144
+},
+{
+"file": "STR",
+"block": "C145",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K145",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 145
+},
+{
+"file": "STR",
+"block": "C146",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 90,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K146",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 146
+},
+{
+"file": "STR",
+"block": "C147",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 7.8,
+"Tf": 95,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K147",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 147
+},
+{
+"file": "STR",
+"block": "C148",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 25,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K148",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 148
+},
+{
+"file": "STR",
+"block": "C149",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 40,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K149",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 149
+},
+{
+"file": "STR",
+"block": "C150",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 55,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K150",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 150
+},
+{
+"file": "STR",
+"block": "C151",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 65,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K151",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 151
+},
+{
+"file": "STR",
+"block": "C152",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 75,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K152",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 152
+},
+{
+"file": "STR",
+"block": "C153",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 80,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K153",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 153
+},
+{
+"file": "STR",
+"block": "C154",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K154",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 154
+},
+{
+"file": "STR",
+"block": "C155",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 90,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K155",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 155
+},
+{
+"file": "STR",
+"block": "C156",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 10,
+"Tf": 95,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K156",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 156
+},
+{
+"file": "STR",
+"block": "C157",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 25,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K157",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 157
+},
+{
+"file": "STR",
+"block": "C158",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 40,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K158",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 158
+},
+{
+"file": "STR",
+"block": "C159",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 55,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K159",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 159
+},
+{
+"file": "STR",
+"block": "C160",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 65,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K160",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 160
+},
+{
+"file": "STR",
+"block": "C161",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 75,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K161",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 161
+},
+{
+"file": "STR",
+"block": "C162",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 80,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K162",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 162
+},
+{
+"file": "STR",
+"block": "C163",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K163",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 163
+},
+{
+"file": "STR",
+"block": "C164",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 90,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K164",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 164
+},
+{
+"file": "STR",
+"block": "C165",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 95,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K165",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 165
+},
+{
+"file": "STR",
+"block": "C166",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 25,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K166",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 166
+},
+{
+"file": "STR",
+"block": "C167",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 40,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K167",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 167
+},
+{
+"file": "STR",
+"block": "C168",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 55,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K168",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 168
+},
+{
+"file": "STR",
+"block": "C169",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 65,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K169",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 169
+},
+{
+"file": "STR",
+"block": "C170",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 75,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K170",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 170
+},
+{
+"file": "STR",
+"block": "C171",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 80,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K171",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 171
+},
+{
+"file": "STR",
+"block": "C172",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K172",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 172
+},
+{
+"file": "STR",
+"block": "C173",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 90,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K173",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 173
+},
+{
+"file": "STR",
+"block": "C174",
+"tech": "STR",
+"study": "feedT",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 95,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K174",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 174
+},
+{
+"file": "STR",
+"block": "C175",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "T83"
+},
+{
+"file": "STR",
+"block": "K175",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 175
+},
+{
+"file": "STR",
+"block": "C176",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V0.25"
+},
+{
+"file": "STR",
+"block": "K176",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 176
+},
+{
+"file": "STR",
+"block": "C177",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V0.5"
+},
+{
+"file": "STR",
+"block": "K177",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 177
+},
+{
+"file": "STR",
+"block": "C178",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V0.75"
+},
+{
+"file": "STR",
+"block": "K178",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 178
+},
+{
+"file": "STR",
+"block": "C179",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "V1"
+},
+{
+"file": "STR",
+"block": "K179",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 179
+},
+{
+"file": "STR",
+"block": "C180",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "T101"
+},
+{
+"file": "STR",
+"block": "K180",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 180
+},
+{
+"file": "STR",
+"block": "C181",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "T120"
+},
+{
+"file": "STR",
+"block": "K181",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 181
+},
+{
+"file": "STR",
+"block": "C182",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "T150"
+},
+{
+"file": "STR",
+"block": "K182",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 182
+},
+{
+"file": "STR",
+"block": "C183",
+"tech": "STR",
+"study": "quality",
+"P": 1,
+"N": 6,
+"steam": 15,
+"Tf": 85,
+"q": "T200"
+},
+{
+"file": "STR",
+"block": "K183",
+"tech": "STR",
+"study": "overhead condenser",
+"of": 183
+},
+{
+"file": "STR",
+"block": "H0",
+"tech": "STR",
+"study": "preheater",
+"Tf": 25
+},
+{
+"file": "STR",
+"block": "H1",
+"tech": "STR",
+"study": "preheater",
+"Tf": 40
+},
+{
+"file": "STR",
+"block": "H2",
+"tech": "STR",
+"study": "preheater",
+"Tf": 55
+},
+{
+"file": "STR",
+"block": "H3",
+"tech": "STR",
+"study": "preheater",
+"Tf": 65
+},
+{
+"file": "STR",
+"block": "H4",
+"tech": "STR",
+"study": "preheater",
+"Tf": 75
+},
+{
+"file": "STR",
+"block": "H5",
+"tech": "STR",
+"study": "preheater",
+"Tf": 80
+},
+{
+"file": "STR",
+"block": "H6",
+"tech": "STR",
+"study": "preheater",
+"Tf": 85
+},
+{
+"file": "STR",
+"block": "H7",
+"tech": "STR",
+"study": "preheater",
+"Tf": 90
+},
+{
+"file": "STR",
+"block": "H8",
+"tech": "STR",
+"study": "preheater",
+"Tf": 95
+},
+{
+"file": "STR",
+"block": "C900",
+"tech": "STR",
+"study": "lab",
+"P": 1,
+"N": 6,
+"steam": 20,
+"Tf": 85,
+"q": "T101"
+},
+{
+"file": "F2S0",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "F2S0",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "F2S0",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "F2S0",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "F2S1",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "F2S1",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "F2S1",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "F2S1",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "F2S2",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "UNIFAC"
+},
+{
+"file": "F2S2",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "UNIFAC"
+},
+{
+"file": "F2S2",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "UNIFAC"
+},
+{
+"file": "F2S2",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "UNIFAC"
+},
+{
+"file": "F2S3",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "RK-SOAVE"
+},
+{
+"file": "F2S3",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "RK-SOAVE"
+},
+{
+"file": "F2S3",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "RK-SOAVE"
+},
+{
+"file": "F2S3",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "RK-SOAVE"
+},
+{
+"file": "F2S4",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "WILSON"
+},
+{
+"file": "F2S4",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "WILSON"
+},
+{
+"file": "F2S4",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "WILSON"
+},
+{
+"file": "F2S4",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "WILSON"
+},
+{
+"file": "F3S0",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "F3S0",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "F3S0",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "F3S0",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "F3S1",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "F3S1",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "F3S1",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "F3S1",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "F3S2",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "UNIF-LL"
+},
+{
+"file": "F3S2",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "UNIF-LL"
+},
+{
+"file": "F3S2",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "UNIF-LL"
+},
+{
+"file": "F3S2",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "UNIF-LL"
+},
+{
+"file": "F3S3",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "UNIFAC"
+},
+{
+"file": "F3S3",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "UNIFAC"
+},
+{
+"file": "F3S3",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "UNIFAC"
+},
+{
+"file": "F3S3",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "UNIFAC"
+},
+{
+"file": "F3S4",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "F3S4",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "F3S4",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "F3S4",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "F3S5",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "RK-SOAVE"
+},
+{
+"file": "F3S5",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "RK-SOAVE"
+},
+{
+"file": "F3S5",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "RK-SOAVE"
+},
+{
+"file": "F3S5",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "RK-SOAVE"
+},
+{
+"file": "FL2",
+"block": "C0",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C1",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C2",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C3",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C4",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C5",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C6",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C7",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C8",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C9",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C10",
+"tech": "FL2",
+"study": "vf",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C11",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C12",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C13",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C14",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C15",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C16",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C17",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C18",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C19",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C20",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C21",
+"tech": "FL2",
+"study": "vf",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C22",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C23",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C24",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C25",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C26",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C27",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C28",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C29",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C30",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C31",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C32",
+"tech": "FL2",
+"study": "vf",
+"P": 1,
+"z": 0.45,
+"vf": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C33",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C34",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C35",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C36",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C37",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C38",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C39",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C40",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C41",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C42",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C43",
+"tech": "FL2",
+"study": "vf",
+"P": 2,
+"z": 0.45,
+"vf": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C44",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C45",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C46",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C47",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C48",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C49",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C50",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C51",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C52",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C53",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C54",
+"tech": "FL2",
+"study": "vf",
+"P": 4,
+"z": 0.45,
+"vf": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C55",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.1,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C56",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.2,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C57",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.3,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C58",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.4,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C59",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C60",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.5,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C61",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.6,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C62",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.7,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C63",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.8,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C64",
+"tech": "FL2",
+"study": "comp",
+"P": 0.5,
+"z": 0.9,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C65",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.1,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C66",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.2,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C67",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.3,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C68",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.4,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C69",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C70",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.5,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C71",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.6,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C72",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.7,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C73",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.8,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C74",
+"tech": "FL2",
+"study": "comp",
+"P": 0.8,
+"z": 0.9,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C75",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.1,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C76",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.2,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C77",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.3,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C78",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.4,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C79",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C80",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.5,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C81",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.6,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C82",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.7,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C83",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.8,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C84",
+"tech": "FL2",
+"study": "comp",
+"P": 1,
+"z": 0.9,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C85",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.1,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C86",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.2,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C87",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.3,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C88",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.4,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C89",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C90",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.5,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C91",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.6,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C92",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.7,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C93",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.8,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C94",
+"tech": "FL2",
+"study": "comp",
+"P": 2,
+"z": 0.9,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C95",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.1,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C96",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.2,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C97",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.3,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C98",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.4,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C99",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.45,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C100",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.5,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C101",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.6,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C102",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.7,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C103",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.8,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C104",
+"tech": "FL2",
+"study": "comp",
+"P": 4,
+"z": 0.9,
+"vf": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C105",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 4.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C106",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 3.75,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C107",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 3.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C108",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 2.25,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C109",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 1.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C110",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 1.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C111",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 0.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C112",
+"tech": "FL2",
+"study": "letdown",
+"P": 5,
+"Pd": 0.3,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C113",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 9.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C114",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 7.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C115",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 6.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C116",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 4.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C117",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 3.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C118",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 2.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C119",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 1.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C120",
+"tech": "FL2",
+"study": "letdown",
+"P": 10,
+"Pd": 0.6,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C121",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 13.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C122",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 11.25,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C123",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 9.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C124",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 6.75,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C125",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 4.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C126",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 3.0,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C127",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 1.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C128",
+"tech": "FL2",
+"study": "letdown",
+"P": 15,
+"Pd": 0.9,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C129",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.001,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C130",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C131",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C132",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.15,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C133",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C134",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.25,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C135",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C136",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.35,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C137",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C138",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C139",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C140",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.55,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C141",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C142",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.65,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C143",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C144",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.75,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C145",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C146",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.85,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C147",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C148",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C149",
+"tech": "FL2",
+"study": "vle",
+"P": 0.5,
+"z": 0.999,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C150",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.001,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C151",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C152",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C153",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.15,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C154",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C155",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.25,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C156",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C157",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.35,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C158",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C159",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C160",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C161",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.55,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C162",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C163",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.65,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C164",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C165",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.75,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C166",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C167",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.85,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C168",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C169",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C170",
+"tech": "FL2",
+"study": "vle",
+"P": 0.8,
+"z": 0.999,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C171",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.001,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C172",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C173",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C174",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.15,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C175",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C176",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.25,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C177",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C178",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.35,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C179",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C180",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C181",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C182",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.55,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C183",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C184",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.65,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C185",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C186",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.75,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C187",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C188",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.85,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C189",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C190",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C191",
+"tech": "FL2",
+"study": "vle",
+"P": 1,
+"z": 0.999,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C192",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.001,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C193",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C194",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C195",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.15,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C196",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C197",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.25,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C198",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C199",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.35,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C200",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C201",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C202",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C203",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.55,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C204",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C205",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.65,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C206",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C207",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.75,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C208",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C209",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.85,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C210",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C211",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C212",
+"tech": "FL2",
+"study": "vle",
+"P": 2,
+"z": 0.999,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C213",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.001,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C214",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.05,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C215",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.1,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C216",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.15,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C217",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.2,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C218",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.25,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C219",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.3,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C220",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.35,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C221",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.4,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C222",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.45,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C223",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.5,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C224",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.55,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C225",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.6,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C226",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.65,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C227",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.7,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C228",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.75,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C229",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.8,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C230",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.85,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C231",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.9,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C232",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.95,
+"method": "PENG-ROB"
+},
+{
+"file": "FL2",
+"block": "C233",
+"tech": "FL2",
+"study": "vle",
+"P": 4,
+"z": 0.999,
+"method": "PENG-ROB"
+},
+{
+"file": "FL3",
+"block": "C0",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.05,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C1",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.1,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C2",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C3",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.3,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C4",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C5",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.5,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C6",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C7",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.7,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C8",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C9",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.9,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C10",
+"tech": "FL3",
+"study": "vf",
+"T": 80,
+"z": 0.55,
+"vf": 0.95,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C11",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.05,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C12",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.1,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C13",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C14",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.3,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C15",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C16",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.5,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C17",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C18",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.7,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C19",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C20",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.9,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C21",
+"tech": "FL3",
+"study": "vf",
+"T": 100,
+"z": 0.55,
+"vf": 0.95,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C22",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.05,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C23",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.1,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C24",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C25",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.3,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C26",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C27",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.5,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C28",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C29",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.7,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C30",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C31",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.9,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C32",
+"tech": "FL3",
+"study": "vf",
+"T": 120,
+"z": 0.55,
+"vf": 0.95,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C33",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.05,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C34",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.1,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C35",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.2,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C36",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.3,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C37",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C38",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.5,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C39",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.6,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C40",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.7,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C41",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.8,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C42",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.9,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C43",
+"tech": "FL3",
+"study": "vf",
+"T": 140,
+"z": 0.55,
+"vf": 0.95,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C44",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.1,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C45",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.2,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C46",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.3,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C47",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.4,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C48",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.5,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C49",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C50",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.6,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C51",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.7,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C52",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.8,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C53",
+"tech": "FL3",
+"study": "comp",
+"T": 80,
+"z": 0.9,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C54",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.1,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C55",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.2,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C56",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.3,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C57",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.4,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C58",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.5,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C59",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C60",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.6,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C61",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.7,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C62",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.8,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C63",
+"tech": "FL3",
+"study": "comp",
+"T": 100,
+"z": 0.9,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C64",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.1,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C65",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.2,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C66",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.3,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C67",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.4,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C68",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.5,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C69",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C70",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.6,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C71",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.7,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C72",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.8,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C73",
+"tech": "FL3",
+"study": "comp",
+"T": 120,
+"z": 0.9,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C74",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.1,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C75",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.2,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C76",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.3,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C77",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.4,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C78",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.5,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C79",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.55,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C80",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.6,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C81",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.7,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C82",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.8,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "FL3",
+"block": "C83",
+"tech": "FL3",
+"study": "comp",
+"T": 140,
+"z": 0.9,
+"vf": 0.4,
+"method": "NRTL"
+},
+{
+"file": "LLE",
+"block": "C0X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 0
+},
+{
+"file": "LLE",
+"block": "K0",
+"tech": "LLE",
+"study": "recovery",
+"i": 0
+},
+{
+"file": "LLE",
+"block": "H0",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 0
+},
+{
+"file": "LLE",
+"block": "C1X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 1
+},
+{
+"file": "LLE",
+"block": "K1",
+"tech": "LLE",
+"study": "recovery",
+"i": 1
+},
+{
+"file": "LLE",
+"block": "H1",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 1
+},
+{
+"file": "LLE",
+"block": "C2X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 2
+},
+{
+"file": "LLE",
+"block": "K2",
+"tech": "LLE",
+"study": "recovery",
+"i": 2
+},
+{
+"file": "LLE",
+"block": "H2",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 2
+},
+{
+"file": "LLE",
+"block": "C3X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 3
+},
+{
+"file": "LLE",
+"block": "K3",
+"tech": "LLE",
+"study": "recovery",
+"i": 3
+},
+{
+"file": "LLE",
+"block": "H3",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 3
+},
+{
+"file": "LLE",
+"block": "C4X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 4
+},
+{
+"file": "LLE",
+"block": "K4",
+"tech": "LLE",
+"study": "recovery",
+"i": 4
+},
+{
+"file": "LLE",
+"block": "H4",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 4
+},
+{
+"file": "LLE",
+"block": "C5X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 5
+},
+{
+"file": "LLE",
+"block": "K5",
+"tech": "LLE",
+"study": "recovery",
+"i": 5
+},
+{
+"file": "LLE",
+"block": "H5",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 5
+},
+{
+"file": "LLE",
+"block": "C6X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 6
+},
+{
+"file": "LLE",
+"block": "K6",
+"tech": "LLE",
+"study": "recovery",
+"i": 6
+},
+{
+"file": "LLE",
+"block": "H6",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 6
+},
+{
+"file": "LLE",
+"block": "C7X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 7
+},
+{
+"file": "LLE",
+"block": "K7",
+"tech": "LLE",
+"study": "recovery",
+"i": 7
+},
+{
+"file": "LLE",
+"block": "H7",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 7
+},
+{
+"file": "LLE",
+"block": "C8X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 8
+},
+{
+"file": "LLE",
+"block": "K8",
+"tech": "LLE",
+"study": "recovery",
+"i": 8
+},
+{
+"file": "LLE",
+"block": "H8",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 8
+},
+{
+"file": "LLE",
+"block": "C9X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 9
+},
+{
+"file": "LLE",
+"block": "K9",
+"tech": "LLE",
+"study": "recovery",
+"i": 9
+},
+{
+"file": "LLE",
+"block": "H9",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 9
+},
+{
+"file": "LLE",
+"block": "C10X0",
+"tech": "LLE",
+"study": "solvent",
+"N": 1,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 10
+},
+{
+"file": "LLE",
+"block": "K10",
+"tech": "LLE",
+"study": "recovery",
+"i": 10
+},
+{
+"file": "LLE",
+"block": "H10",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 10
+},
+{
+"file": "LLE",
+"block": "C11",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 11
+},
+{
+"file": "LLE",
+"block": "K11",
+"tech": "LLE",
+"study": "recovery",
+"i": 11
+},
+{
+"file": "LLE",
+"block": "H11",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 11
+},
+{
+"file": "LLE",
+"block": "C12",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 12
+},
+{
+"file": "LLE",
+"block": "K12",
+"tech": "LLE",
+"study": "recovery",
+"i": 12
+},
+{
+"file": "LLE",
+"block": "H12",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 12
+},
+{
+"file": "LLE",
+"block": "C13",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 13
+},
+{
+"file": "LLE",
+"block": "K13",
+"tech": "LLE",
+"study": "recovery",
+"i": 13
+},
+{
+"file": "LLE",
+"block": "H13",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 13
+},
+{
+"file": "LLE",
+"block": "C14",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 14
+},
+{
+"file": "LLE",
+"block": "K14",
+"tech": "LLE",
+"study": "recovery",
+"i": 14
+},
+{
+"file": "LLE",
+"block": "H14",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 14
+},
+{
+"file": "LLE",
+"block": "C15",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 15
+},
+{
+"file": "LLE",
+"block": "K15",
+"tech": "LLE",
+"study": "recovery",
+"i": 15
+},
+{
+"file": "LLE",
+"block": "H15",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 15
+},
+{
+"file": "LLE",
+"block": "C16",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 16
+},
+{
+"file": "LLE",
+"block": "K16",
+"tech": "LLE",
+"study": "recovery",
+"i": 16
+},
+{
+"file": "LLE",
+"block": "H16",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 16
+},
+{
+"file": "LLE",
+"block": "C17",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 17
+},
+{
+"file": "LLE",
+"block": "K17",
+"tech": "LLE",
+"study": "recovery",
+"i": 17
+},
+{
+"file": "LLE",
+"block": "H17",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 17
+},
+{
+"file": "LLE",
+"block": "C18",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 18
+},
+{
+"file": "LLE",
+"block": "K18",
+"tech": "LLE",
+"study": "recovery",
+"i": 18
+},
+{
+"file": "LLE",
+"block": "H18",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 18
+},
+{
+"file": "LLE",
+"block": "C19",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 19
+},
+{
+"file": "LLE",
+"block": "K19",
+"tech": "LLE",
+"study": "recovery",
+"i": 19
+},
+{
+"file": "LLE",
+"block": "H19",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 19
+},
+{
+"file": "LLE",
+"block": "C20",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 20
+},
+{
+"file": "LLE",
+"block": "K20",
+"tech": "LLE",
+"study": "recovery",
+"i": 20
+},
+{
+"file": "LLE",
+"block": "H20",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 20
+},
+{
+"file": "LLE",
+"block": "C21",
+"tech": "LLE",
+"study": "solvent",
+"N": 2,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 21
+},
+{
+"file": "LLE",
+"block": "K21",
+"tech": "LLE",
+"study": "recovery",
+"i": 21
+},
+{
+"file": "LLE",
+"block": "H21",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 21
+},
+{
+"file": "LLE",
+"block": "C22",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 22
+},
+{
+"file": "LLE",
+"block": "K22",
+"tech": "LLE",
+"study": "recovery",
+"i": 22
+},
+{
+"file": "LLE",
+"block": "H22",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 22
+},
+{
+"file": "LLE",
+"block": "C23",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 23
+},
+{
+"file": "LLE",
+"block": "K23",
+"tech": "LLE",
+"study": "recovery",
+"i": 23
+},
+{
+"file": "LLE",
+"block": "H23",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 23
+},
+{
+"file": "LLE",
+"block": "C24",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 24
+},
+{
+"file": "LLE",
+"block": "K24",
+"tech": "LLE",
+"study": "recovery",
+"i": 24
+},
+{
+"file": "LLE",
+"block": "H24",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 24
+},
+{
+"file": "LLE",
+"block": "C25",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 25
+},
+{
+"file": "LLE",
+"block": "K25",
+"tech": "LLE",
+"study": "recovery",
+"i": 25
+},
+{
+"file": "LLE",
+"block": "H25",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 25
+},
+{
+"file": "LLE",
+"block": "C26",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 26
+},
+{
+"file": "LLE",
+"block": "K26",
+"tech": "LLE",
+"study": "recovery",
+"i": 26
+},
+{
+"file": "LLE",
+"block": "H26",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 26
+},
+{
+"file": "LLE",
+"block": "C27",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 27
+},
+{
+"file": "LLE",
+"block": "K27",
+"tech": "LLE",
+"study": "recovery",
+"i": 27
+},
+{
+"file": "LLE",
+"block": "H27",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 27
+},
+{
+"file": "LLE",
+"block": "C28",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 28
+},
+{
+"file": "LLE",
+"block": "K28",
+"tech": "LLE",
+"study": "recovery",
+"i": 28
+},
+{
+"file": "LLE",
+"block": "H28",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 28
+},
+{
+"file": "LLE",
+"block": "C29",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 29
+},
+{
+"file": "LLE",
+"block": "K29",
+"tech": "LLE",
+"study": "recovery",
+"i": 29
+},
+{
+"file": "LLE",
+"block": "H29",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 29
+},
+{
+"file": "LLE",
+"block": "C30",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 30
+},
+{
+"file": "LLE",
+"block": "K30",
+"tech": "LLE",
+"study": "recovery",
+"i": 30
+},
+{
+"file": "LLE",
+"block": "H30",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 30
+},
+{
+"file": "LLE",
+"block": "C31",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 31
+},
+{
+"file": "LLE",
+"block": "K31",
+"tech": "LLE",
+"study": "recovery",
+"i": 31
+},
+{
+"file": "LLE",
+"block": "H31",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 31
+},
+{
+"file": "LLE",
+"block": "C32",
+"tech": "LLE",
+"study": "solvent",
+"N": 3,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 32
+},
+{
+"file": "LLE",
+"block": "K32",
+"tech": "LLE",
+"study": "recovery",
+"i": 32
+},
+{
+"file": "LLE",
+"block": "H32",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 32
+},
+{
+"file": "LLE",
+"block": "C33",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 33
+},
+{
+"file": "LLE",
+"block": "K33",
+"tech": "LLE",
+"study": "recovery",
+"i": 33
+},
+{
+"file": "LLE",
+"block": "H33",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 33
+},
+{
+"file": "LLE",
+"block": "C34",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 34
+},
+{
+"file": "LLE",
+"block": "K34",
+"tech": "LLE",
+"study": "recovery",
+"i": 34
+},
+{
+"file": "LLE",
+"block": "H34",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 34
+},
+{
+"file": "LLE",
+"block": "C35",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 35
+},
+{
+"file": "LLE",
+"block": "K35",
+"tech": "LLE",
+"study": "recovery",
+"i": 35
+},
+{
+"file": "LLE",
+"block": "H35",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 35
+},
+{
+"file": "LLE",
+"block": "C36",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 36
+},
+{
+"file": "LLE",
+"block": "K36",
+"tech": "LLE",
+"study": "recovery",
+"i": 36
+},
+{
+"file": "LLE",
+"block": "H36",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 36
+},
+{
+"file": "LLE",
+"block": "C37",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 37
+},
+{
+"file": "LLE",
+"block": "K37",
+"tech": "LLE",
+"study": "recovery",
+"i": 37
+},
+{
+"file": "LLE",
+"block": "H37",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 37
+},
+{
+"file": "LLE",
+"block": "C38",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 38
+},
+{
+"file": "LLE",
+"block": "K38",
+"tech": "LLE",
+"study": "recovery",
+"i": 38
+},
+{
+"file": "LLE",
+"block": "H38",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 38
+},
+{
+"file": "LLE",
+"block": "C39",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 39
+},
+{
+"file": "LLE",
+"block": "K39",
+"tech": "LLE",
+"study": "recovery",
+"i": 39
+},
+{
+"file": "LLE",
+"block": "H39",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 39
+},
+{
+"file": "LLE",
+"block": "C40",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 40
+},
+{
+"file": "LLE",
+"block": "K40",
+"tech": "LLE",
+"study": "recovery",
+"i": 40
+},
+{
+"file": "LLE",
+"block": "H40",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 40
+},
+{
+"file": "LLE",
+"block": "C41",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 41
+},
+{
+"file": "LLE",
+"block": "K41",
+"tech": "LLE",
+"study": "recovery",
+"i": 41
+},
+{
+"file": "LLE",
+"block": "H41",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 41
+},
+{
+"file": "LLE",
+"block": "C42",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 42
+},
+{
+"file": "LLE",
+"block": "K42",
+"tech": "LLE",
+"study": "recovery",
+"i": 42
+},
+{
+"file": "LLE",
+"block": "H42",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 42
+},
+{
+"file": "LLE",
+"block": "C43",
+"tech": "LLE",
+"study": "solvent",
+"N": 5,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 43
+},
+{
+"file": "LLE",
+"block": "K43",
+"tech": "LLE",
+"study": "recovery",
+"i": 43
+},
+{
+"file": "LLE",
+"block": "H43",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 43
+},
+{
+"file": "LLE",
+"block": "C44",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 44
+},
+{
+"file": "LLE",
+"block": "K44",
+"tech": "LLE",
+"study": "recovery",
+"i": 44
+},
+{
+"file": "LLE",
+"block": "H44",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 44
+},
+{
+"file": "LLE",
+"block": "C45",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 45
+},
+{
+"file": "LLE",
+"block": "K45",
+"tech": "LLE",
+"study": "recovery",
+"i": 45
+},
+{
+"file": "LLE",
+"block": "H45",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 45
+},
+{
+"file": "LLE",
+"block": "C46",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 46
+},
+{
+"file": "LLE",
+"block": "K46",
+"tech": "LLE",
+"study": "recovery",
+"i": 46
+},
+{
+"file": "LLE",
+"block": "H46",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 46
+},
+{
+"file": "LLE",
+"block": "C47",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 47
+},
+{
+"file": "LLE",
+"block": "K47",
+"tech": "LLE",
+"study": "recovery",
+"i": 47
+},
+{
+"file": "LLE",
+"block": "H47",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 47
+},
+{
+"file": "LLE",
+"block": "C48",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 48
+},
+{
+"file": "LLE",
+"block": "K48",
+"tech": "LLE",
+"study": "recovery",
+"i": 48
+},
+{
+"file": "LLE",
+"block": "H48",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 48
+},
+{
+"file": "LLE",
+"block": "C49",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 49
+},
+{
+"file": "LLE",
+"block": "K49",
+"tech": "LLE",
+"study": "recovery",
+"i": 49
+},
+{
+"file": "LLE",
+"block": "H49",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 49
+},
+{
+"file": "LLE",
+"block": "C50",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 50
+},
+{
+"file": "LLE",
+"block": "K50",
+"tech": "LLE",
+"study": "recovery",
+"i": 50
+},
+{
+"file": "LLE",
+"block": "H50",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 50
+},
+{
+"file": "LLE",
+"block": "C51",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 51
+},
+{
+"file": "LLE",
+"block": "K51",
+"tech": "LLE",
+"study": "recovery",
+"i": 51
+},
+{
+"file": "LLE",
+"block": "H51",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 51
+},
+{
+"file": "LLE",
+"block": "C52",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 52
+},
+{
+"file": "LLE",
+"block": "K52",
+"tech": "LLE",
+"study": "recovery",
+"i": 52
+},
+{
+"file": "LLE",
+"block": "H52",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 52
+},
+{
+"file": "LLE",
+"block": "C53",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 53
+},
+{
+"file": "LLE",
+"block": "K53",
+"tech": "LLE",
+"study": "recovery",
+"i": 53
+},
+{
+"file": "LLE",
+"block": "H53",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 53
+},
+{
+"file": "LLE",
+"block": "C54",
+"tech": "LLE",
+"study": "solvent",
+"N": 8,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 54
+},
+{
+"file": "LLE",
+"block": "K54",
+"tech": "LLE",
+"study": "recovery",
+"i": 54
+},
+{
+"file": "LLE",
+"block": "H54",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 54
+},
+{
+"file": "LLE",
+"block": "C55X0",
+"tech": "LLE",
+"study": "stages",
+"N": 1,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 55
+},
+{
+"file": "LLE",
+"block": "K55",
+"tech": "LLE",
+"study": "recovery",
+"i": 55
+},
+{
+"file": "LLE",
+"block": "H55",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 55
+},
+{
+"file": "LLE",
+"block": "C56",
+"tech": "LLE",
+"study": "stages",
+"N": 2,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 56
+},
+{
+"file": "LLE",
+"block": "K56",
+"tech": "LLE",
+"study": "recovery",
+"i": 56
+},
+{
+"file": "LLE",
+"block": "H56",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 56
+},
+{
+"file": "LLE",
+"block": "C57",
+"tech": "LLE",
+"study": "stages",
+"N": 3,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 57
+},
+{
+"file": "LLE",
+"block": "K57",
+"tech": "LLE",
+"study": "recovery",
+"i": 57
+},
+{
+"file": "LLE",
+"block": "H57",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 57
+},
+{
+"file": "LLE",
+"block": "C58",
+"tech": "LLE",
+"study": "stages",
+"N": 4,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 58
+},
+{
+"file": "LLE",
+"block": "K58",
+"tech": "LLE",
+"study": "recovery",
+"i": 58
+},
+{
+"file": "LLE",
+"block": "H58",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 58
+},
+{
+"file": "LLE",
+"block": "C59",
+"tech": "LLE",
+"study": "stages",
+"N": 5,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 59
+},
+{
+"file": "LLE",
+"block": "K59",
+"tech": "LLE",
+"study": "recovery",
+"i": 59
+},
+{
+"file": "LLE",
+"block": "H59",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 59
+},
+{
+"file": "LLE",
+"block": "C60",
+"tech": "LLE",
+"study": "stages",
+"N": 6,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 60
+},
+{
+"file": "LLE",
+"block": "K60",
+"tech": "LLE",
+"study": "recovery",
+"i": 60
+},
+{
+"file": "LLE",
+"block": "H60",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 60
+},
+{
+"file": "LLE",
+"block": "C61",
+"tech": "LLE",
+"study": "stages",
+"N": 7,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 61
+},
+{
+"file": "LLE",
+"block": "K61",
+"tech": "LLE",
+"study": "recovery",
+"i": 61
+},
+{
+"file": "LLE",
+"block": "H61",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 61
+},
+{
+"file": "LLE",
+"block": "C62",
+"tech": "LLE",
+"study": "stages",
+"N": 8,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 62
+},
+{
+"file": "LLE",
+"block": "K62",
+"tech": "LLE",
+"study": "recovery",
+"i": 62
+},
+{
+"file": "LLE",
+"block": "H62",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 62
+},
+{
+"file": "LLE",
+"block": "C63",
+"tech": "LLE",
+"study": "stages",
+"N": 9,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 63
+},
+{
+"file": "LLE",
+"block": "K63",
+"tech": "LLE",
+"study": "recovery",
+"i": 63
+},
+{
+"file": "LLE",
+"block": "H63",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 63
+},
+{
+"file": "LLE",
+"block": "C64",
+"tech": "LLE",
+"study": "stages",
+"N": 10,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 64
+},
+{
+"file": "LLE",
+"block": "K64",
+"tech": "LLE",
+"study": "recovery",
+"i": 64
+},
+{
+"file": "LLE",
+"block": "H64",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 64
+},
+{
+"file": "LLE",
+"block": "C65X0",
+"tech": "LLE",
+"study": "stages",
+"N": 1,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 65
+},
+{
+"file": "LLE",
+"block": "K65",
+"tech": "LLE",
+"study": "recovery",
+"i": 65
+},
+{
+"file": "LLE",
+"block": "H65",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 65
+},
+{
+"file": "LLE",
+"block": "C66",
+"tech": "LLE",
+"study": "stages",
+"N": 2,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 66
+},
+{
+"file": "LLE",
+"block": "K66",
+"tech": "LLE",
+"study": "recovery",
+"i": 66
+},
+{
+"file": "LLE",
+"block": "H66",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 66
+},
+{
+"file": "LLE",
+"block": "C67",
+"tech": "LLE",
+"study": "stages",
+"N": 3,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 67
+},
+{
+"file": "LLE",
+"block": "K67",
+"tech": "LLE",
+"study": "recovery",
+"i": 67
+},
+{
+"file": "LLE",
+"block": "H67",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 67
+},
+{
+"file": "LLE",
+"block": "C68",
+"tech": "LLE",
+"study": "stages",
+"N": 4,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 68
+},
+{
+"file": "LLE",
+"block": "K68",
+"tech": "LLE",
+"study": "recovery",
+"i": 68
+},
+{
+"file": "LLE",
+"block": "H68",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 68
+},
+{
+"file": "LLE",
+"block": "C69",
+"tech": "LLE",
+"study": "stages",
+"N": 5,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 69
+},
+{
+"file": "LLE",
+"block": "K69",
+"tech": "LLE",
+"study": "recovery",
+"i": 69
+},
+{
+"file": "LLE",
+"block": "H69",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 69
+},
+{
+"file": "LLE",
+"block": "C70",
+"tech": "LLE",
+"study": "stages",
+"N": 6,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 70
+},
+{
+"file": "LLE",
+"block": "K70",
+"tech": "LLE",
+"study": "recovery",
+"i": 70
+},
+{
+"file": "LLE",
+"block": "H70",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 70
+},
+{
+"file": "LLE",
+"block": "C71",
+"tech": "LLE",
+"study": "stages",
+"N": 7,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 71
+},
+{
+"file": "LLE",
+"block": "K71",
+"tech": "LLE",
+"study": "recovery",
+"i": 71
+},
+{
+"file": "LLE",
+"block": "H71",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 71
+},
+{
+"file": "LLE",
+"block": "C72",
+"tech": "LLE",
+"study": "stages",
+"N": 8,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 72
+},
+{
+"file": "LLE",
+"block": "K72",
+"tech": "LLE",
+"study": "recovery",
+"i": 72
+},
+{
+"file": "LLE",
+"block": "H72",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 72
+},
+{
+"file": "LLE",
+"block": "C73",
+"tech": "LLE",
+"study": "stages",
+"N": 9,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 73
+},
+{
+"file": "LLE",
+"block": "K73",
+"tech": "LLE",
+"study": "recovery",
+"i": 73
+},
+{
+"file": "LLE",
+"block": "H73",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 73
+},
+{
+"file": "LLE",
+"block": "C74",
+"tech": "LLE",
+"study": "stages",
+"N": 10,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 74
+},
+{
+"file": "LLE",
+"block": "K74",
+"tech": "LLE",
+"study": "recovery",
+"i": 74
+},
+{
+"file": "LLE",
+"block": "H74",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 74
+},
+{
+"file": "LLE",
+"block": "C75X0",
+"tech": "LLE",
+"study": "stages",
+"N": 1,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 75
+},
+{
+"file": "LLE",
+"block": "K75",
+"tech": "LLE",
+"study": "recovery",
+"i": 75
+},
+{
+"file": "LLE",
+"block": "H75",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 75
+},
+{
+"file": "LLE",
+"block": "C76",
+"tech": "LLE",
+"study": "stages",
+"N": 2,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 76
+},
+{
+"file": "LLE",
+"block": "K76",
+"tech": "LLE",
+"study": "recovery",
+"i": 76
+},
+{
+"file": "LLE",
+"block": "H76",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 76
+},
+{
+"file": "LLE",
+"block": "C77",
+"tech": "LLE",
+"study": "stages",
+"N": 3,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 77
+},
+{
+"file": "LLE",
+"block": "K77",
+"tech": "LLE",
+"study": "recovery",
+"i": 77
+},
+{
+"file": "LLE",
+"block": "H77",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 77
+},
+{
+"file": "LLE",
+"block": "C78",
+"tech": "LLE",
+"study": "stages",
+"N": 4,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 78
+},
+{
+"file": "LLE",
+"block": "K78",
+"tech": "LLE",
+"study": "recovery",
+"i": 78
+},
+{
+"file": "LLE",
+"block": "H78",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 78
+},
+{
+"file": "LLE",
+"block": "C79",
+"tech": "LLE",
+"study": "stages",
+"N": 5,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 79
+},
+{
+"file": "LLE",
+"block": "K79",
+"tech": "LLE",
+"study": "recovery",
+"i": 79
+},
+{
+"file": "LLE",
+"block": "H79",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 79
+},
+{
+"file": "LLE",
+"block": "C80",
+"tech": "LLE",
+"study": "stages",
+"N": 6,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 80
+},
+{
+"file": "LLE",
+"block": "K80",
+"tech": "LLE",
+"study": "recovery",
+"i": 80
+},
+{
+"file": "LLE",
+"block": "H80",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 80
+},
+{
+"file": "LLE",
+"block": "C81",
+"tech": "LLE",
+"study": "stages",
+"N": 7,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 81
+},
+{
+"file": "LLE",
+"block": "K81",
+"tech": "LLE",
+"study": "recovery",
+"i": 81
+},
+{
+"file": "LLE",
+"block": "H81",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 81
+},
+{
+"file": "LLE",
+"block": "C82",
+"tech": "LLE",
+"study": "stages",
+"N": 8,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 82
+},
+{
+"file": "LLE",
+"block": "K82",
+"tech": "LLE",
+"study": "recovery",
+"i": 82
+},
+{
+"file": "LLE",
+"block": "H82",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 82
+},
+{
+"file": "LLE",
+"block": "C83",
+"tech": "LLE",
+"study": "stages",
+"N": 9,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 83
+},
+{
+"file": "LLE",
+"block": "K83",
+"tech": "LLE",
+"study": "recovery",
+"i": 83
+},
+{
+"file": "LLE",
+"block": "H83",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 83
+},
+{
+"file": "LLE",
+"block": "C84",
+"tech": "LLE",
+"study": "stages",
+"N": 10,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 84
+},
+{
+"file": "LLE",
+"block": "K84",
+"tech": "LLE",
+"study": "recovery",
+"i": 84
+},
+{
+"file": "LLE",
+"block": "H84",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 84
+},
+{
+"file": "LLE",
+"block": "C85X0",
+"tech": "LLE",
+"study": "stages",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 85
+},
+{
+"file": "LLE",
+"block": "K85",
+"tech": "LLE",
+"study": "recovery",
+"i": 85
+},
+{
+"file": "LLE",
+"block": "H85",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 85
+},
+{
+"file": "LLE",
+"block": "C86",
+"tech": "LLE",
+"study": "stages",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 86
+},
+{
+"file": "LLE",
+"block": "K86",
+"tech": "LLE",
+"study": "recovery",
+"i": 86
+},
+{
+"file": "LLE",
+"block": "H86",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 86
+},
+{
+"file": "LLE",
+"block": "C87",
+"tech": "LLE",
+"study": "stages",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 87
+},
+{
+"file": "LLE",
+"block": "K87",
+"tech": "LLE",
+"study": "recovery",
+"i": 87
+},
+{
+"file": "LLE",
+"block": "H87",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 87
+},
+{
+"file": "LLE",
+"block": "C88",
+"tech": "LLE",
+"study": "stages",
+"N": 4,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 88
+},
+{
+"file": "LLE",
+"block": "K88",
+"tech": "LLE",
+"study": "recovery",
+"i": 88
+},
+{
+"file": "LLE",
+"block": "H88",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 88
+},
+{
+"file": "LLE",
+"block": "C89",
+"tech": "LLE",
+"study": "stages",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 89
+},
+{
+"file": "LLE",
+"block": "K89",
+"tech": "LLE",
+"study": "recovery",
+"i": 89
+},
+{
+"file": "LLE",
+"block": "H89",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 89
+},
+{
+"file": "LLE",
+"block": "C90",
+"tech": "LLE",
+"study": "stages",
+"N": 6,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 90
+},
+{
+"file": "LLE",
+"block": "K90",
+"tech": "LLE",
+"study": "recovery",
+"i": 90
+},
+{
+"file": "LLE",
+"block": "H90",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 90
+},
+{
+"file": "LLE",
+"block": "C91",
+"tech": "LLE",
+"study": "stages",
+"N": 7,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 91
+},
+{
+"file": "LLE",
+"block": "K91",
+"tech": "LLE",
+"study": "recovery",
+"i": 91
+},
+{
+"file": "LLE",
+"block": "H91",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 91
+},
+{
+"file": "LLE",
+"block": "C92",
+"tech": "LLE",
+"study": "stages",
+"N": 8,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 92
+},
+{
+"file": "LLE",
+"block": "K92",
+"tech": "LLE",
+"study": "recovery",
+"i": 92
+},
+{
+"file": "LLE",
+"block": "H92",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 92
+},
+{
+"file": "LLE",
+"block": "C93",
+"tech": "LLE",
+"study": "stages",
+"N": 9,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 93
+},
+{
+"file": "LLE",
+"block": "K93",
+"tech": "LLE",
+"study": "recovery",
+"i": 93
+},
+{
+"file": "LLE",
+"block": "H93",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 93
+},
+{
+"file": "LLE",
+"block": "C94",
+"tech": "LLE",
+"study": "stages",
+"N": 10,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 94
+},
+{
+"file": "LLE",
+"block": "K94",
+"tech": "LLE",
+"study": "recovery",
+"i": 94
+},
+{
+"file": "LLE",
+"block": "H94",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 94
+},
+{
+"file": "LLE",
+"block": "C95X0",
+"tech": "LLE",
+"study": "stages",
+"N": 1,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 95
+},
+{
+"file": "LLE",
+"block": "K95",
+"tech": "LLE",
+"study": "recovery",
+"i": 95
+},
+{
+"file": "LLE",
+"block": "H95",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 95
+},
+{
+"file": "LLE",
+"block": "C96",
+"tech": "LLE",
+"study": "stages",
+"N": 2,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 96
+},
+{
+"file": "LLE",
+"block": "K96",
+"tech": "LLE",
+"study": "recovery",
+"i": 96
+},
+{
+"file": "LLE",
+"block": "H96",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 96
+},
+{
+"file": "LLE",
+"block": "C97",
+"tech": "LLE",
+"study": "stages",
+"N": 3,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 97
+},
+{
+"file": "LLE",
+"block": "K97",
+"tech": "LLE",
+"study": "recovery",
+"i": 97
+},
+{
+"file": "LLE",
+"block": "H97",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 97
+},
+{
+"file": "LLE",
+"block": "C98",
+"tech": "LLE",
+"study": "stages",
+"N": 4,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 98
+},
+{
+"file": "LLE",
+"block": "K98",
+"tech": "LLE",
+"study": "recovery",
+"i": 98
+},
+{
+"file": "LLE",
+"block": "H98",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 98
+},
+{
+"file": "LLE",
+"block": "C99",
+"tech": "LLE",
+"study": "stages",
+"N": 5,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 99
+},
+{
+"file": "LLE",
+"block": "K99",
+"tech": "LLE",
+"study": "recovery",
+"i": 99
+},
+{
+"file": "LLE",
+"block": "H99",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 99
+},
+{
+"file": "LLE",
+"block": "C100",
+"tech": "LLE",
+"study": "stages",
+"N": 6,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 100
+},
+{
+"file": "LLE",
+"block": "K100",
+"tech": "LLE",
+"study": "recovery",
+"i": 100
+},
+{
+"file": "LLE",
+"block": "H100",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 100
+},
+{
+"file": "LLE",
+"block": "C101",
+"tech": "LLE",
+"study": "stages",
+"N": 7,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 101
+},
+{
+"file": "LLE",
+"block": "K101",
+"tech": "LLE",
+"study": "recovery",
+"i": 101
+},
+{
+"file": "LLE",
+"block": "H101",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 101
+},
+{
+"file": "LLE",
+"block": "C102",
+"tech": "LLE",
+"study": "stages",
+"N": 8,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 102
+},
+{
+"file": "LLE",
+"block": "K102",
+"tech": "LLE",
+"study": "recovery",
+"i": 102
+},
+{
+"file": "LLE",
+"block": "H102",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 102
+},
+{
+"file": "LLE",
+"block": "C103",
+"tech": "LLE",
+"study": "stages",
+"N": 9,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 103
+},
+{
+"file": "LLE",
+"block": "K103",
+"tech": "LLE",
+"study": "recovery",
+"i": 103
+},
+{
+"file": "LLE",
+"block": "H103",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 103
+},
+{
+"file": "LLE",
+"block": "C104",
+"tech": "LLE",
+"study": "stages",
+"N": 10,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 104
+},
+{
+"file": "LLE",
+"block": "K104",
+"tech": "LLE",
+"study": "recovery",
+"i": 104
+},
+{
+"file": "LLE",
+"block": "H104",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 104
+},
+{
+"file": "LLE",
+"block": "C105X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 5,
+"z": 0.1,
+"i": 105
+},
+{
+"file": "LLE",
+"block": "K105",
+"tech": "LLE",
+"study": "recovery",
+"i": 105
+},
+{
+"file": "LLE",
+"block": "H105",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 105
+},
+{
+"file": "LLE",
+"block": "C106X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 10,
+"z": 0.1,
+"i": 106
+},
+{
+"file": "LLE",
+"block": "K106",
+"tech": "LLE",
+"study": "recovery",
+"i": 106
+},
+{
+"file": "LLE",
+"block": "H106",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 106
+},
+{
+"file": "LLE",
+"block": "C107X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 15,
+"z": 0.1,
+"i": 107
+},
+{
+"file": "LLE",
+"block": "K107",
+"tech": "LLE",
+"study": "recovery",
+"i": 107
+},
+{
+"file": "LLE",
+"block": "H107",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 107
+},
+{
+"file": "LLE",
+"block": "C108X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 108
+},
+{
+"file": "LLE",
+"block": "K108",
+"tech": "LLE",
+"study": "recovery",
+"i": 108
+},
+{
+"file": "LLE",
+"block": "H108",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 108
+},
+{
+"file": "LLE",
+"block": "C109X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 25,
+"z": 0.1,
+"i": 109
+},
+{
+"file": "LLE",
+"block": "K109",
+"tech": "LLE",
+"study": "recovery",
+"i": 109
+},
+{
+"file": "LLE",
+"block": "H109",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 109
+},
+{
+"file": "LLE",
+"block": "C110X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 30,
+"z": 0.1,
+"i": 110
+},
+{
+"file": "LLE",
+"block": "K110",
+"tech": "LLE",
+"study": "recovery",
+"i": 110
+},
+{
+"file": "LLE",
+"block": "H110",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 110
+},
+{
+"file": "LLE",
+"block": "C111X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 35,
+"z": 0.1,
+"i": 111
+},
+{
+"file": "LLE",
+"block": "K111",
+"tech": "LLE",
+"study": "recovery",
+"i": 111
+},
+{
+"file": "LLE",
+"block": "H111",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 111
+},
+{
+"file": "LLE",
+"block": "C112X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 40,
+"z": 0.1,
+"i": 112
+},
+{
+"file": "LLE",
+"block": "K112",
+"tech": "LLE",
+"study": "recovery",
+"i": 112
+},
+{
+"file": "LLE",
+"block": "H112",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 112
+},
+{
+"file": "LLE",
+"block": "C113X0",
+"tech": "LLE",
+"study": "temp",
+"N": 1,
+"solvent": 100,
+"T": 50,
+"z": 0.1,
+"i": 113
+},
+{
+"file": "LLE",
+"block": "K113",
+"tech": "LLE",
+"study": "recovery",
+"i": 113
+},
+{
+"file": "LLE",
+"block": "H113",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 113
+},
+{
+"file": "LLE",
+"block": "C114",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 5,
+"z": 0.1,
+"i": 114
+},
+{
+"file": "LLE",
+"block": "K114",
+"tech": "LLE",
+"study": "recovery",
+"i": 114
+},
+{
+"file": "LLE",
+"block": "H114",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 114
+},
+{
+"file": "LLE",
+"block": "C115",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 10,
+"z": 0.1,
+"i": 115
+},
+{
+"file": "LLE",
+"block": "K115",
+"tech": "LLE",
+"study": "recovery",
+"i": 115
+},
+{
+"file": "LLE",
+"block": "H115",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 115
+},
+{
+"file": "LLE",
+"block": "C116",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 15,
+"z": 0.1,
+"i": 116
+},
+{
+"file": "LLE",
+"block": "K116",
+"tech": "LLE",
+"study": "recovery",
+"i": 116
+},
+{
+"file": "LLE",
+"block": "H116",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 116
+},
+{
+"file": "LLE",
+"block": "C117",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 117
+},
+{
+"file": "LLE",
+"block": "K117",
+"tech": "LLE",
+"study": "recovery",
+"i": 117
+},
+{
+"file": "LLE",
+"block": "H117",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 117
+},
+{
+"file": "LLE",
+"block": "C118",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 25,
+"z": 0.1,
+"i": 118
+},
+{
+"file": "LLE",
+"block": "K118",
+"tech": "LLE",
+"study": "recovery",
+"i": 118
+},
+{
+"file": "LLE",
+"block": "H118",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 118
+},
+{
+"file": "LLE",
+"block": "C119",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 30,
+"z": 0.1,
+"i": 119
+},
+{
+"file": "LLE",
+"block": "K119",
+"tech": "LLE",
+"study": "recovery",
+"i": 119
+},
+{
+"file": "LLE",
+"block": "H119",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 119
+},
+{
+"file": "LLE",
+"block": "C120",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 35,
+"z": 0.1,
+"i": 120
+},
+{
+"file": "LLE",
+"block": "K120",
+"tech": "LLE",
+"study": "recovery",
+"i": 120
+},
+{
+"file": "LLE",
+"block": "H120",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 120
+},
+{
+"file": "LLE",
+"block": "C121",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 40,
+"z": 0.1,
+"i": 121
+},
+{
+"file": "LLE",
+"block": "K121",
+"tech": "LLE",
+"study": "recovery",
+"i": 121
+},
+{
+"file": "LLE",
+"block": "H121",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 121
+},
+{
+"file": "LLE",
+"block": "C122",
+"tech": "LLE",
+"study": "temp",
+"N": 2,
+"solvent": 100,
+"T": 50,
+"z": 0.1,
+"i": 122
+},
+{
+"file": "LLE",
+"block": "K122",
+"tech": "LLE",
+"study": "recovery",
+"i": 122
+},
+{
+"file": "LLE",
+"block": "H122",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 122
+},
+{
+"file": "LLE",
+"block": "C123",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 5,
+"z": 0.1,
+"i": 123
+},
+{
+"file": "LLE",
+"block": "K123",
+"tech": "LLE",
+"study": "recovery",
+"i": 123
+},
+{
+"file": "LLE",
+"block": "H123",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 123
+},
+{
+"file": "LLE",
+"block": "C124",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 10,
+"z": 0.1,
+"i": 124
+},
+{
+"file": "LLE",
+"block": "K124",
+"tech": "LLE",
+"study": "recovery",
+"i": 124
+},
+{
+"file": "LLE",
+"block": "H124",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 124
+},
+{
+"file": "LLE",
+"block": "C125",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 15,
+"z": 0.1,
+"i": 125
+},
+{
+"file": "LLE",
+"block": "K125",
+"tech": "LLE",
+"study": "recovery",
+"i": 125
+},
+{
+"file": "LLE",
+"block": "H125",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 125
+},
+{
+"file": "LLE",
+"block": "C126",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 126
+},
+{
+"file": "LLE",
+"block": "K126",
+"tech": "LLE",
+"study": "recovery",
+"i": 126
+},
+{
+"file": "LLE",
+"block": "H126",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 126
+},
+{
+"file": "LLE",
+"block": "C127",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 25,
+"z": 0.1,
+"i": 127
+},
+{
+"file": "LLE",
+"block": "K127",
+"tech": "LLE",
+"study": "recovery",
+"i": 127
+},
+{
+"file": "LLE",
+"block": "H127",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 127
+},
+{
+"file": "LLE",
+"block": "C128",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 30,
+"z": 0.1,
+"i": 128
+},
+{
+"file": "LLE",
+"block": "K128",
+"tech": "LLE",
+"study": "recovery",
+"i": 128
+},
+{
+"file": "LLE",
+"block": "H128",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 128
+},
+{
+"file": "LLE",
+"block": "C129",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 35,
+"z": 0.1,
+"i": 129
+},
+{
+"file": "LLE",
+"block": "K129",
+"tech": "LLE",
+"study": "recovery",
+"i": 129
+},
+{
+"file": "LLE",
+"block": "H129",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 129
+},
+{
+"file": "LLE",
+"block": "C130",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 40,
+"z": 0.1,
+"i": 130
+},
+{
+"file": "LLE",
+"block": "K130",
+"tech": "LLE",
+"study": "recovery",
+"i": 130
+},
+{
+"file": "LLE",
+"block": "H130",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 130
+},
+{
+"file": "LLE",
+"block": "C131",
+"tech": "LLE",
+"study": "temp",
+"N": 3,
+"solvent": 100,
+"T": 50,
+"z": 0.1,
+"i": 131
+},
+{
+"file": "LLE",
+"block": "K131",
+"tech": "LLE",
+"study": "recovery",
+"i": 131
+},
+{
+"file": "LLE",
+"block": "H131",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 131
+},
+{
+"file": "LLE",
+"block": "C132",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 5,
+"z": 0.1,
+"i": 132
+},
+{
+"file": "LLE",
+"block": "K132",
+"tech": "LLE",
+"study": "recovery",
+"i": 132
+},
+{
+"file": "LLE",
+"block": "H132",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 132
+},
+{
+"file": "LLE",
+"block": "C133",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 10,
+"z": 0.1,
+"i": 133
+},
+{
+"file": "LLE",
+"block": "K133",
+"tech": "LLE",
+"study": "recovery",
+"i": 133
+},
+{
+"file": "LLE",
+"block": "H133",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 133
+},
+{
+"file": "LLE",
+"block": "C134",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 15,
+"z": 0.1,
+"i": 134
+},
+{
+"file": "LLE",
+"block": "K134",
+"tech": "LLE",
+"study": "recovery",
+"i": 134
+},
+{
+"file": "LLE",
+"block": "H134",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 134
+},
+{
+"file": "LLE",
+"block": "C135",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 135
+},
+{
+"file": "LLE",
+"block": "K135",
+"tech": "LLE",
+"study": "recovery",
+"i": 135
+},
+{
+"file": "LLE",
+"block": "H135",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 135
+},
+{
+"file": "LLE",
+"block": "C136",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 25,
+"z": 0.1,
+"i": 136
+},
+{
+"file": "LLE",
+"block": "K136",
+"tech": "LLE",
+"study": "recovery",
+"i": 136
+},
+{
+"file": "LLE",
+"block": "H136",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 136
+},
+{
+"file": "LLE",
+"block": "C137",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 30,
+"z": 0.1,
+"i": 137
+},
+{
+"file": "LLE",
+"block": "K137",
+"tech": "LLE",
+"study": "recovery",
+"i": 137
+},
+{
+"file": "LLE",
+"block": "H137",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 137
+},
+{
+"file": "LLE",
+"block": "C138",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 35,
+"z": 0.1,
+"i": 138
+},
+{
+"file": "LLE",
+"block": "K138",
+"tech": "LLE",
+"study": "recovery",
+"i": 138
+},
+{
+"file": "LLE",
+"block": "H138",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 138
+},
+{
+"file": "LLE",
+"block": "C139",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 40,
+"z": 0.1,
+"i": 139
+},
+{
+"file": "LLE",
+"block": "K139",
+"tech": "LLE",
+"study": "recovery",
+"i": 139
+},
+{
+"file": "LLE",
+"block": "H139",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 139
+},
+{
+"file": "LLE",
+"block": "C140",
+"tech": "LLE",
+"study": "temp",
+"N": 5,
+"solvent": 100,
+"T": 50,
+"z": 0.1,
+"i": 140
+},
+{
+"file": "LLE",
+"block": "K140",
+"tech": "LLE",
+"study": "recovery",
+"i": 140
+},
+{
+"file": "LLE",
+"block": "H140",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 140
+},
+{
+"file": "LLE",
+"block": "C141X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.01,
+"i": 141
+},
+{
+"file": "LLE",
+"block": "K141",
+"tech": "LLE",
+"study": "recovery",
+"i": 141
+},
+{
+"file": "LLE",
+"block": "H141",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 141
+},
+{
+"file": "LLE",
+"block": "C142X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.025,
+"i": 142
+},
+{
+"file": "LLE",
+"block": "K142",
+"tech": "LLE",
+"study": "recovery",
+"i": 142
+},
+{
+"file": "LLE",
+"block": "H142",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 142
+},
+{
+"file": "LLE",
+"block": "C143X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.05,
+"i": 143
+},
+{
+"file": "LLE",
+"block": "K143",
+"tech": "LLE",
+"study": "recovery",
+"i": 143
+},
+{
+"file": "LLE",
+"block": "H143",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 143
+},
+{
+"file": "LLE",
+"block": "C144X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.075,
+"i": 144
+},
+{
+"file": "LLE",
+"block": "K144",
+"tech": "LLE",
+"study": "recovery",
+"i": 144
+},
+{
+"file": "LLE",
+"block": "H144",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 144
+},
+{
+"file": "LLE",
+"block": "C145X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 145
+},
+{
+"file": "LLE",
+"block": "K145",
+"tech": "LLE",
+"study": "recovery",
+"i": 145
+},
+{
+"file": "LLE",
+"block": "H145",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 145
+},
+{
+"file": "LLE",
+"block": "C146X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.15,
+"i": 146
+},
+{
+"file": "LLE",
+"block": "K146",
+"tech": "LLE",
+"study": "recovery",
+"i": 146
+},
+{
+"file": "LLE",
+"block": "H146",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 146
+},
+{
+"file": "LLE",
+"block": "C147X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.2,
+"i": 147
+},
+{
+"file": "LLE",
+"block": "K147",
+"tech": "LLE",
+"study": "recovery",
+"i": 147
+},
+{
+"file": "LLE",
+"block": "H147",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 147
+},
+{
+"file": "LLE",
+"block": "C148X0",
+"tech": "LLE",
+"study": "load",
+"N": 1,
+"solvent": 100,
+"T": 19.85,
+"z": 0.25,
+"i": 148
+},
+{
+"file": "LLE",
+"block": "K148",
+"tech": "LLE",
+"study": "recovery",
+"i": 148
+},
+{
+"file": "LLE",
+"block": "H148",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 148
+},
+{
+"file": "LLE",
+"block": "C149",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.01,
+"i": 149
+},
+{
+"file": "LLE",
+"block": "K149",
+"tech": "LLE",
+"study": "recovery",
+"i": 149
+},
+{
+"file": "LLE",
+"block": "H149",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 149
+},
+{
+"file": "LLE",
+"block": "C150",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.025,
+"i": 150
+},
+{
+"file": "LLE",
+"block": "K150",
+"tech": "LLE",
+"study": "recovery",
+"i": 150
+},
+{
+"file": "LLE",
+"block": "H150",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 150
+},
+{
+"file": "LLE",
+"block": "C151",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.05,
+"i": 151
+},
+{
+"file": "LLE",
+"block": "K151",
+"tech": "LLE",
+"study": "recovery",
+"i": 151
+},
+{
+"file": "LLE",
+"block": "H151",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 151
+},
+{
+"file": "LLE",
+"block": "C152",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.075,
+"i": 152
+},
+{
+"file": "LLE",
+"block": "K152",
+"tech": "LLE",
+"study": "recovery",
+"i": 152
+},
+{
+"file": "LLE",
+"block": "H152",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 152
+},
+{
+"file": "LLE",
+"block": "C153",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 153
+},
+{
+"file": "LLE",
+"block": "K153",
+"tech": "LLE",
+"study": "recovery",
+"i": 153
+},
+{
+"file": "LLE",
+"block": "H153",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 153
+},
+{
+"file": "LLE",
+"block": "C154",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.15,
+"i": 154
+},
+{
+"file": "LLE",
+"block": "K154",
+"tech": "LLE",
+"study": "recovery",
+"i": 154
+},
+{
+"file": "LLE",
+"block": "H154",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 154
+},
+{
+"file": "LLE",
+"block": "C155",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.2,
+"i": 155
+},
+{
+"file": "LLE",
+"block": "K155",
+"tech": "LLE",
+"study": "recovery",
+"i": 155
+},
+{
+"file": "LLE",
+"block": "H155",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 155
+},
+{
+"file": "LLE",
+"block": "C156",
+"tech": "LLE",
+"study": "load",
+"N": 2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.25,
+"i": 156
+},
+{
+"file": "LLE",
+"block": "K156",
+"tech": "LLE",
+"study": "recovery",
+"i": 156
+},
+{
+"file": "LLE",
+"block": "H156",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 156
+},
+{
+"file": "LLE",
+"block": "C157",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.01,
+"i": 157
+},
+{
+"file": "LLE",
+"block": "K157",
+"tech": "LLE",
+"study": "recovery",
+"i": 157
+},
+{
+"file": "LLE",
+"block": "H157",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 157
+},
+{
+"file": "LLE",
+"block": "C158",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.025,
+"i": 158
+},
+{
+"file": "LLE",
+"block": "K158",
+"tech": "LLE",
+"study": "recovery",
+"i": 158
+},
+{
+"file": "LLE",
+"block": "H158",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 158
+},
+{
+"file": "LLE",
+"block": "C159",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.05,
+"i": 159
+},
+{
+"file": "LLE",
+"block": "K159",
+"tech": "LLE",
+"study": "recovery",
+"i": 159
+},
+{
+"file": "LLE",
+"block": "H159",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 159
+},
+{
+"file": "LLE",
+"block": "C160",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.075,
+"i": 160
+},
+{
+"file": "LLE",
+"block": "K160",
+"tech": "LLE",
+"study": "recovery",
+"i": 160
+},
+{
+"file": "LLE",
+"block": "H160",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 160
+},
+{
+"file": "LLE",
+"block": "C161",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 161
+},
+{
+"file": "LLE",
+"block": "K161",
+"tech": "LLE",
+"study": "recovery",
+"i": 161
+},
+{
+"file": "LLE",
+"block": "H161",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 161
+},
+{
+"file": "LLE",
+"block": "C162",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.15,
+"i": 162
+},
+{
+"file": "LLE",
+"block": "K162",
+"tech": "LLE",
+"study": "recovery",
+"i": 162
+},
+{
+"file": "LLE",
+"block": "H162",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 162
+},
+{
+"file": "LLE",
+"block": "C163",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.2,
+"i": 163
+},
+{
+"file": "LLE",
+"block": "K163",
+"tech": "LLE",
+"study": "recovery",
+"i": 163
+},
+{
+"file": "LLE",
+"block": "H163",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 163
+},
+{
+"file": "LLE",
+"block": "C164",
+"tech": "LLE",
+"study": "load",
+"N": 3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.25,
+"i": 164
+},
+{
+"file": "LLE",
+"block": "K164",
+"tech": "LLE",
+"study": "recovery",
+"i": 164
+},
+{
+"file": "LLE",
+"block": "H164",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 164
+},
+{
+"file": "LLE",
+"block": "C165",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.01,
+"i": 165
+},
+{
+"file": "LLE",
+"block": "K165",
+"tech": "LLE",
+"study": "recovery",
+"i": 165
+},
+{
+"file": "LLE",
+"block": "H165",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 165
+},
+{
+"file": "LLE",
+"block": "C166",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.025,
+"i": 166
+},
+{
+"file": "LLE",
+"block": "K166",
+"tech": "LLE",
+"study": "recovery",
+"i": 166
+},
+{
+"file": "LLE",
+"block": "H166",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 166
+},
+{
+"file": "LLE",
+"block": "C167",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.05,
+"i": 167
+},
+{
+"file": "LLE",
+"block": "K167",
+"tech": "LLE",
+"study": "recovery",
+"i": 167
+},
+{
+"file": "LLE",
+"block": "H167",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 167
+},
+{
+"file": "LLE",
+"block": "C168",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.075,
+"i": 168
+},
+{
+"file": "LLE",
+"block": "K168",
+"tech": "LLE",
+"study": "recovery",
+"i": 168
+},
+{
+"file": "LLE",
+"block": "H168",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 168
+},
+{
+"file": "LLE",
+"block": "C169",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 169
+},
+{
+"file": "LLE",
+"block": "K169",
+"tech": "LLE",
+"study": "recovery",
+"i": 169
+},
+{
+"file": "LLE",
+"block": "H169",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 169
+},
+{
+"file": "LLE",
+"block": "C170",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.15,
+"i": 170
+},
+{
+"file": "LLE",
+"block": "K170",
+"tech": "LLE",
+"study": "recovery",
+"i": 170
+},
+{
+"file": "LLE",
+"block": "H170",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 170
+},
+{
+"file": "LLE",
+"block": "C171",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.2,
+"i": 171
+},
+{
+"file": "LLE",
+"block": "K171",
+"tech": "LLE",
+"study": "recovery",
+"i": 171
+},
+{
+"file": "LLE",
+"block": "H171",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 171
+},
+{
+"file": "LLE",
+"block": "C172",
+"tech": "LLE",
+"study": "load",
+"N": 5,
+"solvent": 100,
+"T": 19.85,
+"z": 0.25,
+"i": 172
+},
+{
+"file": "LLE",
+"block": "K172",
+"tech": "LLE",
+"study": "recovery",
+"i": 172
+},
+{
+"file": "LLE",
+"block": "H172",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 172
+},
+{
+"file": "LLE",
+"block": "C173X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 173
+},
+{
+"file": "LLE",
+"block": "C173X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 173
+},
+{
+"file": "LLE",
+"block": "K173",
+"tech": "LLE",
+"study": "recovery",
+"i": 173
+},
+{
+"file": "LLE",
+"block": "H173",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 173
+},
+{
+"file": "LLE",
+"block": "C174X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 174
+},
+{
+"file": "LLE",
+"block": "C174X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 174
+},
+{
+"file": "LLE",
+"block": "K174",
+"tech": "LLE",
+"study": "recovery",
+"i": 174
+},
+{
+"file": "LLE",
+"block": "H174",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 174
+},
+{
+"file": "LLE",
+"block": "C175X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 175
+},
+{
+"file": "LLE",
+"block": "C175X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 175
+},
+{
+"file": "LLE",
+"block": "K175",
+"tech": "LLE",
+"study": "recovery",
+"i": 175
+},
+{
+"file": "LLE",
+"block": "H175",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 175
+},
+{
+"file": "LLE",
+"block": "C176X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 176
+},
+{
+"file": "LLE",
+"block": "C176X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 176
+},
+{
+"file": "LLE",
+"block": "K176",
+"tech": "LLE",
+"study": "recovery",
+"i": 176
+},
+{
+"file": "LLE",
+"block": "H176",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 176
+},
+{
+"file": "LLE",
+"block": "C177X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 177
+},
+{
+"file": "LLE",
+"block": "C177X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 177
+},
+{
+"file": "LLE",
+"block": "K177",
+"tech": "LLE",
+"study": "recovery",
+"i": 177
+},
+{
+"file": "LLE",
+"block": "H177",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 177
+},
+{
+"file": "LLE",
+"block": "C178X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 178
+},
+{
+"file": "LLE",
+"block": "C178X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 178
+},
+{
+"file": "LLE",
+"block": "K178",
+"tech": "LLE",
+"study": "recovery",
+"i": 178
+},
+{
+"file": "LLE",
+"block": "H178",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 178
+},
+{
+"file": "LLE",
+"block": "C179X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 179
+},
+{
+"file": "LLE",
+"block": "C179X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 179
+},
+{
+"file": "LLE",
+"block": "K179",
+"tech": "LLE",
+"study": "recovery",
+"i": 179
+},
+{
+"file": "LLE",
+"block": "H179",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 179
+},
+{
+"file": "LLE",
+"block": "C180X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 180
+},
+{
+"file": "LLE",
+"block": "C180X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 180
+},
+{
+"file": "LLE",
+"block": "K180",
+"tech": "LLE",
+"study": "recovery",
+"i": 180
+},
+{
+"file": "LLE",
+"block": "H180",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 180
+},
+{
+"file": "LLE",
+"block": "C181X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 181
+},
+{
+"file": "LLE",
+"block": "C181X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 181
+},
+{
+"file": "LLE",
+"block": "K181",
+"tech": "LLE",
+"study": "recovery",
+"i": 181
+},
+{
+"file": "LLE",
+"block": "H181",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 181
+},
+{
+"file": "LLE",
+"block": "C182X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 182
+},
+{
+"file": "LLE",
+"block": "C182X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 182
+},
+{
+"file": "LLE",
+"block": "K182",
+"tech": "LLE",
+"study": "recovery",
+"i": 182
+},
+{
+"file": "LLE",
+"block": "H182",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 182
+},
+{
+"file": "LLE",
+"block": "C183X0",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 183
+},
+{
+"file": "LLE",
+"block": "C183X1",
+"tech": "LLE",
+"study": "cross",
+"N": -2,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 183
+},
+{
+"file": "LLE",
+"block": "K183",
+"tech": "LLE",
+"study": "recovery",
+"i": 183
+},
+{
+"file": "LLE",
+"block": "H183",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 183
+},
+{
+"file": "LLE",
+"block": "C184X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 184
+},
+{
+"file": "LLE",
+"block": "C184X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 184
+},
+{
+"file": "LLE",
+"block": "C184X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 184
+},
+{
+"file": "LLE",
+"block": "K184",
+"tech": "LLE",
+"study": "recovery",
+"i": 184
+},
+{
+"file": "LLE",
+"block": "H184",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 184
+},
+{
+"file": "LLE",
+"block": "C185X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 185
+},
+{
+"file": "LLE",
+"block": "C185X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 185
+},
+{
+"file": "LLE",
+"block": "C185X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 185
+},
+{
+"file": "LLE",
+"block": "K185",
+"tech": "LLE",
+"study": "recovery",
+"i": 185
+},
+{
+"file": "LLE",
+"block": "H185",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 185
+},
+{
+"file": "LLE",
+"block": "C186X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 186
+},
+{
+"file": "LLE",
+"block": "C186X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 186
+},
+{
+"file": "LLE",
+"block": "C186X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 186
+},
+{
+"file": "LLE",
+"block": "K186",
+"tech": "LLE",
+"study": "recovery",
+"i": 186
+},
+{
+"file": "LLE",
+"block": "H186",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 186
+},
+{
+"file": "LLE",
+"block": "C187X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 187
+},
+{
+"file": "LLE",
+"block": "C187X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 187
+},
+{
+"file": "LLE",
+"block": "C187X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 187
+},
+{
+"file": "LLE",
+"block": "K187",
+"tech": "LLE",
+"study": "recovery",
+"i": 187
+},
+{
+"file": "LLE",
+"block": "H187",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 187
+},
+{
+"file": "LLE",
+"block": "C188X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 188
+},
+{
+"file": "LLE",
+"block": "C188X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 188
+},
+{
+"file": "LLE",
+"block": "C188X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 188
+},
+{
+"file": "LLE",
+"block": "K188",
+"tech": "LLE",
+"study": "recovery",
+"i": 188
+},
+{
+"file": "LLE",
+"block": "H188",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 188
+},
+{
+"file": "LLE",
+"block": "C189X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 189
+},
+{
+"file": "LLE",
+"block": "C189X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 189
+},
+{
+"file": "LLE",
+"block": "C189X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 189
+},
+{
+"file": "LLE",
+"block": "K189",
+"tech": "LLE",
+"study": "recovery",
+"i": 189
+},
+{
+"file": "LLE",
+"block": "H189",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 189
+},
+{
+"file": "LLE",
+"block": "C190X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 190
+},
+{
+"file": "LLE",
+"block": "C190X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 190
+},
+{
+"file": "LLE",
+"block": "C190X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 190
+},
+{
+"file": "LLE",
+"block": "K190",
+"tech": "LLE",
+"study": "recovery",
+"i": 190
+},
+{
+"file": "LLE",
+"block": "H190",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 190
+},
+{
+"file": "LLE",
+"block": "C191X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 191
+},
+{
+"file": "LLE",
+"block": "C191X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 191
+},
+{
+"file": "LLE",
+"block": "C191X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 191
+},
+{
+"file": "LLE",
+"block": "K191",
+"tech": "LLE",
+"study": "recovery",
+"i": 191
+},
+{
+"file": "LLE",
+"block": "H191",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 191
+},
+{
+"file": "LLE",
+"block": "C192X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 192
+},
+{
+"file": "LLE",
+"block": "C192X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 192
+},
+{
+"file": "LLE",
+"block": "C192X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 192
+},
+{
+"file": "LLE",
+"block": "K192",
+"tech": "LLE",
+"study": "recovery",
+"i": 192
+},
+{
+"file": "LLE",
+"block": "H192",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 192
+},
+{
+"file": "LLE",
+"block": "C193X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 193
+},
+{
+"file": "LLE",
+"block": "C193X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 193
+},
+{
+"file": "LLE",
+"block": "C193X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 193
+},
+{
+"file": "LLE",
+"block": "K193",
+"tech": "LLE",
+"study": "recovery",
+"i": 193
+},
+{
+"file": "LLE",
+"block": "H193",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 193
+},
+{
+"file": "LLE",
+"block": "C194X0",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 194
+},
+{
+"file": "LLE",
+"block": "C194X1",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 194
+},
+{
+"file": "LLE",
+"block": "C194X2",
+"tech": "LLE",
+"study": "cross",
+"N": -3,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 194
+},
+{
+"file": "LLE",
+"block": "K194",
+"tech": "LLE",
+"study": "recovery",
+"i": 194
+},
+{
+"file": "LLE",
+"block": "H194",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 194
+},
+{
+"file": "LLE",
+"block": "C195X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 195
+},
+{
+"file": "LLE",
+"block": "C195X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 195
+},
+{
+"file": "LLE",
+"block": "C195X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 195
+},
+{
+"file": "LLE",
+"block": "C195X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 20,
+"T": 19.85,
+"z": 0.1,
+"i": 195
+},
+{
+"file": "LLE",
+"block": "K195",
+"tech": "LLE",
+"study": "recovery",
+"i": 195
+},
+{
+"file": "LLE",
+"block": "H195",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 195
+},
+{
+"file": "LLE",
+"block": "C196X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 196
+},
+{
+"file": "LLE",
+"block": "C196X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 196
+},
+{
+"file": "LLE",
+"block": "C196X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 196
+},
+{
+"file": "LLE",
+"block": "C196X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 30,
+"T": 19.85,
+"z": 0.1,
+"i": 196
+},
+{
+"file": "LLE",
+"block": "K196",
+"tech": "LLE",
+"study": "recovery",
+"i": 196
+},
+{
+"file": "LLE",
+"block": "H196",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 196
+},
+{
+"file": "LLE",
+"block": "C197X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 197
+},
+{
+"file": "LLE",
+"block": "C197X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 197
+},
+{
+"file": "LLE",
+"block": "C197X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 197
+},
+{
+"file": "LLE",
+"block": "C197X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 40,
+"T": 19.85,
+"z": 0.1,
+"i": 197
+},
+{
+"file": "LLE",
+"block": "K197",
+"tech": "LLE",
+"study": "recovery",
+"i": 197
+},
+{
+"file": "LLE",
+"block": "H197",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 197
+},
+{
+"file": "LLE",
+"block": "C198X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 198
+},
+{
+"file": "LLE",
+"block": "C198X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 198
+},
+{
+"file": "LLE",
+"block": "C198X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 198
+},
+{
+"file": "LLE",
+"block": "C198X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 50,
+"T": 19.85,
+"z": 0.1,
+"i": 198
+},
+{
+"file": "LLE",
+"block": "K198",
+"tech": "LLE",
+"study": "recovery",
+"i": 198
+},
+{
+"file": "LLE",
+"block": "H198",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 198
+},
+{
+"file": "LLE",
+"block": "C199X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 199
+},
+{
+"file": "LLE",
+"block": "C199X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 199
+},
+{
+"file": "LLE",
+"block": "C199X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 199
+},
+{
+"file": "LLE",
+"block": "C199X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 60,
+"T": 19.85,
+"z": 0.1,
+"i": 199
+},
+{
+"file": "LLE",
+"block": "K199",
+"tech": "LLE",
+"study": "recovery",
+"i": 199
+},
+{
+"file": "LLE",
+"block": "H199",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 199
+},
+{
+"file": "LLE",
+"block": "C200X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 200
+},
+{
+"file": "LLE",
+"block": "C200X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 200
+},
+{
+"file": "LLE",
+"block": "C200X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 200
+},
+{
+"file": "LLE",
+"block": "C200X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 75,
+"T": 19.85,
+"z": 0.1,
+"i": 200
+},
+{
+"file": "LLE",
+"block": "K200",
+"tech": "LLE",
+"study": "recovery",
+"i": 200
+},
+{
+"file": "LLE",
+"block": "H200",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 200
+},
+{
+"file": "LLE",
+"block": "C201X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 201
+},
+{
+"file": "LLE",
+"block": "C201X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 201
+},
+{
+"file": "LLE",
+"block": "C201X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 201
+},
+{
+"file": "LLE",
+"block": "C201X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 100,
+"T": 19.85,
+"z": 0.1,
+"i": 201
+},
+{
+"file": "LLE",
+"block": "K201",
+"tech": "LLE",
+"study": "recovery",
+"i": 201
+},
+{
+"file": "LLE",
+"block": "H201",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 201
+},
+{
+"file": "LLE",
+"block": "C202X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 202
+},
+{
+"file": "LLE",
+"block": "C202X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 202
+},
+{
+"file": "LLE",
+"block": "C202X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 202
+},
+{
+"file": "LLE",
+"block": "C202X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 125,
+"T": 19.85,
+"z": 0.1,
+"i": 202
+},
+{
+"file": "LLE",
+"block": "K202",
+"tech": "LLE",
+"study": "recovery",
+"i": 202
+},
+{
+"file": "LLE",
+"block": "H202",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 202
+},
+{
+"file": "LLE",
+"block": "C203X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 203
+},
+{
+"file": "LLE",
+"block": "C203X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 203
+},
+{
+"file": "LLE",
+"block": "C203X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 203
+},
+{
+"file": "LLE",
+"block": "C203X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 150,
+"T": 19.85,
+"z": 0.1,
+"i": 203
+},
+{
+"file": "LLE",
+"block": "K203",
+"tech": "LLE",
+"study": "recovery",
+"i": 203
+},
+{
+"file": "LLE",
+"block": "H203",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 203
+},
+{
+"file": "LLE",
+"block": "C204X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 204
+},
+{
+"file": "LLE",
+"block": "C204X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 204
+},
+{
+"file": "LLE",
+"block": "C204X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 204
+},
+{
+"file": "LLE",
+"block": "C204X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 200,
+"T": 19.85,
+"z": 0.1,
+"i": 204
+},
+{
+"file": "LLE",
+"block": "K204",
+"tech": "LLE",
+"study": "recovery",
+"i": 204
+},
+{
+"file": "LLE",
+"block": "H204",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 204
+},
+{
+"file": "LLE",
+"block": "C205X0",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 205
+},
+{
+"file": "LLE",
+"block": "C205X1",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 205
+},
+{
+"file": "LLE",
+"block": "C205X2",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 205
+},
+{
+"file": "LLE",
+"block": "C205X3",
+"tech": "LLE",
+"study": "cross",
+"N": -4,
+"solvent": 300,
+"T": 19.85,
+"z": 0.1,
+"i": 205
+},
+{
+"file": "LLE",
+"block": "K205",
+"tech": "LLE",
+"study": "recovery",
+"i": 205
+},
+{
+"file": "LLE",
+"block": "H205",
+"tech": "LLE",
+"study": "solvent cooler",
+"i": 205
+},
+{
+"file": "LLE",
+"block": "C206",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 0,
+"i": 206
+},
+{
+"file": "LLE",
+"block": "C207",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 2,
+"i": 207
+},
+{
+"file": "LLE",
+"block": "C208",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 5,
+"i": 208
+},
+{
+"file": "LLE",
+"block": "C209",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 10,
+"i": 209
+},
+{
+"file": "LLE",
+"block": "C210",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 15,
+"i": 210
+},
+{
+"file": "LLE",
+"block": "C211",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 20,
+"i": 211
+},
+{
+"file": "LLE",
+"block": "C212",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 30,
+"i": 212
+},
+{
+"file": "LLE",
+"block": "C213",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 40,
+"i": 213
+},
+{
+"file": "LLE",
+"block": "C214",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 55,
+"i": 214
+},
+{
+"file": "LLE",
+"block": "C215",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 70,
+"i": 215
+},
+{
+"file": "LLE",
+"block": "C216",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 90,
+"i": 216
+},
+{
+"file": "LLE",
+"block": "C217",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 110,
+"i": 217
+},
+{
+"file": "LLE",
+"block": "C218",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 140,
+"i": 218
+},
+{
+"file": "LLE",
+"block": "C219",
+"tech": "LLE",
+"study": "tie",
+"T": 5,
+"a": 170,
+"i": 219
+},
+{
+"file": "LLE",
+"block": "C220",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 0,
+"i": 220
+},
+{
+"file": "LLE",
+"block": "C221",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 2,
+"i": 221
+},
+{
+"file": "LLE",
+"block": "C222",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 5,
+"i": 222
+},
+{
+"file": "LLE",
+"block": "C223",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 10,
+"i": 223
+},
+{
+"file": "LLE",
+"block": "C224",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 15,
+"i": 224
+},
+{
+"file": "LLE",
+"block": "C225",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 20,
+"i": 225
+},
+{
+"file": "LLE",
+"block": "C226",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 30,
+"i": 226
+},
+{
+"file": "LLE",
+"block": "C227",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 40,
+"i": 227
+},
+{
+"file": "LLE",
+"block": "C228",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 55,
+"i": 228
+},
+{
+"file": "LLE",
+"block": "C229",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 70,
+"i": 229
+},
+{
+"file": "LLE",
+"block": "C230",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 90,
+"i": 230
+},
+{
+"file": "LLE",
+"block": "C231",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 110,
+"i": 231
+},
+{
+"file": "LLE",
+"block": "C232",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 140,
+"i": 232
+},
+{
+"file": "LLE",
+"block": "C233",
+"tech": "LLE",
+"study": "tie",
+"T": 19.85,
+"a": 170,
+"i": 233
+},
+{
+"file": "LLE",
+"block": "C234",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 0,
+"i": 234
+},
+{
+"file": "LLE",
+"block": "C235",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 2,
+"i": 235
+},
+{
+"file": "LLE",
+"block": "C236",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 5,
+"i": 236
+},
+{
+"file": "LLE",
+"block": "C237",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 10,
+"i": 237
+},
+{
+"file": "LLE",
+"block": "C238",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 15,
+"i": 238
+},
+{
+"file": "LLE",
+"block": "C239",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 20,
+"i": 239
+},
+{
+"file": "LLE",
+"block": "C240",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 30,
+"i": 240
+},
+{
+"file": "LLE",
+"block": "C241",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 40,
+"i": 241
+},
+{
+"file": "LLE",
+"block": "C242",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 55,
+"i": 242
+},
+{
+"file": "LLE",
+"block": "C243",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 70,
+"i": 243
+},
+{
+"file": "LLE",
+"block": "C244",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 90,
+"i": 244
+},
+{
+"file": "LLE",
+"block": "C245",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 110,
+"i": 245
+},
+{
+"file": "LLE",
+"block": "C246",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 140,
+"i": 246
+},
+{
+"file": "LLE",
+"block": "C247",
+"tech": "LLE",
+"study": "tie",
+"T": 35,
+"a": 170,
+"i": 247
+},
+{
+"file": "LLE",
+"block": "C248",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 0,
+"i": 248
+},
+{
+"file": "LLE",
+"block": "C249",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 2,
+"i": 249
+},
+{
+"file": "LLE",
+"block": "C250",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 5,
+"i": 250
+},
+{
+"file": "LLE",
+"block": "C251",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 10,
+"i": 251
+},
+{
+"file": "LLE",
+"block": "C252",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 15,
+"i": 252
+},
+{
+"file": "LLE",
+"block": "C253",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 20,
+"i": 253
+},
+{
+"file": "LLE",
+"block": "C254",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 30,
+"i": 254
+},
+{
+"file": "LLE",
+"block": "C255",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 40,
+"i": 255
+},
+{
+"file": "LLE",
+"block": "C256",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 55,
+"i": 256
+},
+{
+"file": "LLE",
+"block": "C257",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 70,
+"i": 257
+},
+{
+"file": "LLE",
+"block": "C258",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 90,
+"i": 258
+},
+{
+"file": "LLE",
+"block": "C259",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 110,
+"i": 259
+},
+{
+"file": "LLE",
+"block": "C260",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 140,
+"i": 260
+},
+{
+"file": "LLE",
+"block": "C261",
+"tech": "LLE",
+"study": "tie",
+"T": 50,
+"a": 170,
+"i": 261
+}
+]
